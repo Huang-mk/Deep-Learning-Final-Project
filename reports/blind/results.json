@@ -1,0 +1,108 @@
+{
+  "started": "2026-12-18T11:13:39.100848+00:00",
+  "version": {
+    "engine.py": "41301b53e97d9ef95515f645c0a2fbfcd645f08c08e7c276fc1875935c6f4663",
+    "word.py": "d2f32071fc964fd90da4bbb03e182db651eb737128f0d62a5316705feb37f4d6",
+    "preview.py": "a942deb0cfb8381531bef465d9882695746e7ce9ba48456640bbf8ff635a4d19",
+    "app.py": "a3f23d83039df5177c7d8d353bb4f7ee0f49b275022431458179ab0632e48a22",
+    "vision.py": "3ae8fcfa8b4d4ac0b689cd162c5667db7c64c672ed275f32e2d469c955588d46",
+    "layout.py": "5529a93b1ab8aefa0e1cffb2478174c2e8ee907643f117dabd0407dedd68ea1a",
+    "paddle_worker.py": "e4a45cfe370acc610872d3d53e6a8d4f7cbd4977e4b193ccd6c087c9700f2da9",
+    "compress.py": "0880283986aae7a596353e7edfadd0547be21fc59f9a498ab90c1f98edf6c1cb",
+    "direction.py": "c28f140c6b1df06934d7e66da8261c24a7886a8146b8e1628b562b4bdb41031e",
+    "__init__.py": "2d042f9f573b5e5c4c26c5ba2bf09d3b0ef2cbc3d0202d206b84fe38ddcc3077"
+  },
+  "cases": [
+    {
+      "name": "inventory",
+      "source_hash": "ef97144ed6ac22af1442602494f161317b790dbce97a21ee97a407a53bac6572",
+      "word_hash": "367f6ad1b24af16b004db13ff5475196973da735a6fe867a88a9efb92dde7692",
+      "elapsed_s": 1.225,
+      "preview_pages": 1,
+      "text": "\n自然观察课器材归还单\n周四下午，值班员对南楼实验室的借用器材进行了清点。\n\n物品名称\t应归还数量\t实际归还数量\n放大镜\t18\t17\n温度计\t12\t12\n塑料滴管\t30\t29\n便携秤\t6\t6\n两件尚未归还的器材由带队教师负责核实，下周一再次清点。\n",
+      "tables": [
+        [
+          [
+            "物品名称",
+            "应归还数量",
+            "实际归还数量"
+          ],
+          [
+            "放大镜",
+            "18",
+            "17"
+          ],
+          [
+            "温度计",
+            "12",
+            "12"
+          ],
+          [
+            "塑料滴管",
+            "30",
+            "29"
+          ],
+          [
+            "便携秤",
+            "6",
+            "6"
+          ]
+        ]
+      ],
+      "correct": 15,
+      "total": 15,
+      "can_edit_table": true,
+      "chars": 104,
+      "predicted": 104,
+      "errors": 0,
+      "cer": 0.0,
+      "warnings": [],
+      "image_processing": [],
+      "peak_mib": 373.1
+    },
+    {
+      "name": "street",
+      "source_hash": "4d59bb55e61f498290d34e669ec48855dc4b20787f82c5505f32c65bfc01dc88",
+      "word_hash": "0c2a79cb1a1d866e9a5c36ea969da1be9ea7a559741f159c56a9be4e04cb7a79",
+      "elapsed_s": 1.338,
+      "preview_pages": 1,
+      "text": "\n老街修缮随笔\n\n桥头的石阶\n清晨，工人把松动的条石逐块抬起，\n在背面标好位置。石面有深浅不同的\n车辙，几处边角已被脚步磨圆。\n工匠将碎石填入空隙，压实后再把条\n石安回原位。铺完最后一块时，街口\n的早点铺刚刚收摊。\n\n巷尾的木窗\n午后，木匠从旧窗框上卸下铜扣。\n窗棂的榫头尚好，只需替换两根被\n雨水浸坏的横木。\n木窗装好后，店主轻轻一推，阳光\n落在柜台上。他把修缮日期写进账\n册，又把旧铜扣装了回去。\n\n",
+      "tables": [],
+      "correct": 0,
+      "total": 0,
+      "can_edit_table": null,
+      "chars": 183,
+      "predicted": 183,
+      "errors": 0,
+      "cer": 0.0,
+      "warnings": [],
+      "image_processing": [],
+      "peak_mib": 350.5
+    },
+    {
+      "name": "shore",
+      "source_hash": "ad03df8e60abe6521b7800e057703ffa8e4d13fa4f359620172b63f583d76023",
+      "word_hash": "ed69a848887a58a6b5a60cb8499cb4d3a74ccf8f6df01e2da22b2dba4e1e37a8",
+      "elapsed_s": 11.812,
+      "preview_pages": 1,
+      "text": "\n潮间带野外记录\nField notes from the northern shore\n观察时间为清晨六点，退潮后岩面仍然湿润。\n队员沿岸步行约两百米，在三处浅水洼记录了小鱼的活动。\nSample B17 was collected near a shaded rock.\nWater temperature was 18.6 degrees Celsius.\n返程前，小组再次检查了样品标签和记录本。\n下一次观察将安排在同一地点的涨潮时段。\n",
+      "tables": [],
+      "correct": 0,
+      "total": 0,
+      "can_edit_table": null,
+      "chars": 197,
+      "predicted": 197,
+      "errors": 0,
+      "cer": 0.0,
+      "warnings": [],
+      "image_processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.9848,
+          "enhanced": false
+        }
+      ],
+      "peak_mib": 1832.9
+    }
+  ]
+}

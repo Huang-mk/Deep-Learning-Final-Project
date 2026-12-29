@@ -1,0 +1,645 @@
+{
+  "revision": "5bb509e194c5c2e76ec9d581d4baae9d9427a7236518161e0453a780b71b62f9",
+  "engine": "default",
+  "ablation": null,
+  "records": [
+    {
+      "path": "scan-test-05.pdf",
+      "kind": "scan",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 9,
+          "changes": [
+            {
+              "op": "replace",
+              "ref": "资",
+              "hyp": "1"
+            },
+            {
+              "op": "replace",
+              "ref": "料",
+              "hyp": "0"
+            },
+            {
+              "op": "replace",
+              "ref": "汇",
+              "hyp": "-"
+            },
+            {
+              "op": "replace",
+              "ref": "编",
+              "hyp": "0"
+            },
+            {
+              "op": "replace",
+              "ref": "0",
+              "hyp": "资"
+            },
+            {
+              "op": "replace",
+              "ref": "-",
+              "hyp": "料"
+            },
+            {
+              "op": "replace",
+              "ref": "0",
+              "hyp": "汇"
+            },
+            {
+              "op": "replace",
+              "ref": "1",
+              "hyp": "编"
+            },
+            {
+              "op": "replace",
+              "ref": "1",
+              "hyp": "I"
+            }
+          ],
+          "seconds": 40.81,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9859,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 1
+        },
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 0,
+          "changes": [],
+          "seconds": 18.77,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9856,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 8,
+          "changes": [
+            {
+              "op": "delete",
+              "ref": "资",
+              "hyp": "1"
+            },
+            {
+              "op": "delete",
+              "ref": "料",
+              "hyp": "1"
+            },
+            {
+              "op": "delete",
+              "ref": "汇",
+              "hyp": "1"
+            },
+            {
+              "op": "delete",
+              "ref": "编",
+              "hyp": "1"
+            },
+            {
+              "op": "insert",
+              "ref": "机",
+              "hyp": "资"
+            },
+            {
+              "op": "insert",
+              "ref": "机",
+              "hyp": "料"
+            },
+            {
+              "op": "insert",
+              "ref": "机",
+              "hyp": "汇"
+            },
+            {
+              "op": "insert",
+              "ref": "机",
+              "hyp": "编"
+            }
+          ],
+          "seconds": 32.92,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 90,
+              "confidence": 0.9859,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 90,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 1125,
+        "hyp": 1125,
+        "errors": 1,
+        "changes": [
+          {
+            "op": "replace",
+            "ref": "1",
+            "hyp": "I"
+          }
+        ]
+      },
+      "sections": 3,
+      "seconds": 93.93,
+      "peak_rss_mib": 2302.2
+    },
+    {
+      "path": "scan-test-06.pdf",
+      "kind": "scan",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 360,
+          "hyp": 360,
+          "errors": 9,
+          "changes": [
+            {
+              "op": "delete",
+              "ref": "资",
+              "hyp": "0"
+            },
+            {
+              "op": "delete",
+              "ref": "料",
+              "hyp": "0"
+            },
+            {
+              "op": "delete",
+              "ref": "汇",
+              "hyp": "0"
+            },
+            {
+              "op": "delete",
+              "ref": "编",
+              "hyp": "0"
+            },
+            {
+              "op": "insert",
+              "ref": "校",
+              "hyp": "资"
+            },
+            {
+              "op": "insert",
+              "ref": "校",
+              "hyp": "料"
+            },
+            {
+              "op": "insert",
+              "ref": "校",
+              "hyp": "汇"
+            },
+            {
+              "op": "insert",
+              "ref": "校",
+              "hyp": "编"
+            },
+            {
+              "op": "replace",
+              "ref": "1",
+              "hyp": "I"
+            }
+          ],
+          "seconds": 10.58,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9854,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 1
+        },
+        {
+          "ref": 360,
+          "hyp": 360,
+          "errors": 0,
+          "changes": [],
+          "seconds": 10.11,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9849,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 360,
+          "hyp": 360,
+          "errors": 8,
+          "changes": [
+            {
+              "op": "delete",
+              "ref": "资",
+              "hyp": "0"
+            },
+            {
+              "op": "delete",
+              "ref": "料",
+              "hyp": "0"
+            },
+            {
+              "op": "delete",
+              "ref": "汇",
+              "hyp": "0"
+            },
+            {
+              "op": "delete",
+              "ref": "编",
+              "hyp": "0"
+            },
+            {
+              "op": "insert",
+              "ref": "校",
+              "hyp": "资"
+            },
+            {
+              "op": "insert",
+              "ref": "校",
+              "hyp": "料"
+            },
+            {
+              "op": "insert",
+              "ref": "校",
+              "hyp": "汇"
+            },
+            {
+              "op": "insert",
+              "ref": "校",
+              "hyp": "编"
+            }
+          ],
+          "seconds": 9.75,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 270,
+              "confidence": 0.9853,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 270,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 1080,
+        "hyp": 1080,
+        "errors": 1,
+        "changes": [
+          {
+            "op": "replace",
+            "ref": "1",
+            "hyp": "I"
+          }
+        ]
+      },
+      "sections": 3,
+      "seconds": 31.67,
+      "peak_rss_mib": 2307.8
+    },
+    {
+      "path": "scan-test-07.pdf",
+      "kind": "scan",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 9,
+          "changes": [
+            {
+              "op": "delete",
+              "ref": "资",
+              "hyp": "0"
+            },
+            {
+              "op": "delete",
+              "ref": "料",
+              "hyp": "0"
+            },
+            {
+              "op": "delete",
+              "ref": "汇",
+              "hyp": "0"
+            },
+            {
+              "op": "delete",
+              "ref": "编",
+              "hyp": "0"
+            },
+            {
+              "op": "insert",
+              "ref": "区",
+              "hyp": "资"
+            },
+            {
+              "op": "insert",
+              "ref": "区",
+              "hyp": "料"
+            },
+            {
+              "op": "insert",
+              "ref": "区",
+              "hyp": "汇"
+            },
+            {
+              "op": "insert",
+              "ref": "区",
+              "hyp": "编"
+            },
+            {
+              "op": "replace",
+              "ref": "1",
+              "hyp": "I"
+            }
+          ],
+          "seconds": 7.95,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9864,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 1
+        },
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 0,
+          "changes": [],
+          "seconds": 8.11,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9858,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 8,
+          "changes": [
+            {
+              "op": "delete",
+              "ref": "资",
+              "hyp": "0"
+            },
+            {
+              "op": "delete",
+              "ref": "料",
+              "hyp": "0"
+            },
+            {
+              "op": "delete",
+              "ref": "汇",
+              "hyp": "0"
+            },
+            {
+              "op": "delete",
+              "ref": "编",
+              "hyp": "0"
+            },
+            {
+              "op": "insert",
+              "ref": "区",
+              "hyp": "资"
+            },
+            {
+              "op": "insert",
+              "ref": "区",
+              "hyp": "料"
+            },
+            {
+              "op": "insert",
+              "ref": "区",
+              "hyp": "汇"
+            },
+            {
+              "op": "insert",
+              "ref": "区",
+              "hyp": "编"
+            }
+          ],
+          "seconds": 7.85,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 90,
+              "confidence": 0.9864,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 90,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 1125,
+        "hyp": 1125,
+        "errors": 1,
+        "changes": [
+          {
+            "op": "replace",
+            "ref": "1",
+            "hyp": "I"
+          }
+        ]
+      },
+      "sections": 3,
+      "seconds": 25.09,
+      "peak_rss_mib": 2322.5
+    },
+    {
+      "path": "scan-test-08.pdf",
+      "kind": "scan",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 777,
+          "hyp": 776,
+          "errors": 11,
+          "changes": [
+            {
+              "op": "insert",
+              "ref": "S",
+              "hyp": "0"
+            },
+            {
+              "op": "insert",
+              "ref": "S",
+              "hyp": "8"
+            },
+            {
+              "op": "insert",
+              "ref": "S",
+              "hyp": "-"
+            },
+            {
+              "op": "insert",
+              "ref": "S",
+              "hyp": "0"
+            },
+            {
+              "op": "insert",
+              "ref": "S",
+              "hyp": "1"
+            },
+            {
+              "op": "delete",
+              "ref": "0",
+              "hyp": "T"
+            },
+            {
+              "op": "delete",
+              "ref": "8",
+              "hyp": "T"
+            },
+            {
+              "op": "delete",
+              "ref": "-",
+              "hyp": "T"
+            },
+            {
+              "op": "delete",
+              "ref": "0",
+              "hyp": "T"
+            },
+            {
+              "op": "delete",
+              "ref": "1",
+              "hyp": "T"
+            },
+            {
+              "op": "delete",
+              "ref": "1",
+              "hyp": ""
+            }
+          ],
+          "seconds": 9.57,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9846,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 777,
+          "hyp": 777,
+          "errors": 2,
+          "changes": [
+            {
+              "op": "insert",
+              "ref": "2",
+              "hyp": "_"
+            },
+            {
+              "op": "delete",
+              "ref": "6",
+              "hyp": "%"
+            }
+          ],
+          "seconds": 9.13,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9832,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 777,
+          "hyp": 777,
+          "errors": 0,
+          "changes": [],
+          "seconds": 8.91,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 180,
+              "confidence": 0.9845,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 180,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 2331,
+        "hyp": 2330,
+        "errors": 3,
+        "changes": [
+          {
+            "op": "delete",
+            "ref": "1",
+            "hyp": "S"
+          },
+          {
+            "op": "insert",
+            "ref": "2",
+            "hyp": "_"
+          },
+          {
+            "op": "delete",
+            "ref": "6",
+            "hyp": "%"
+          }
+        ]
+      },
+      "sections": 3,
+      "seconds": 28.74,
+      "peak_rss_mib": 2310.8
+    }
+  ]
+}

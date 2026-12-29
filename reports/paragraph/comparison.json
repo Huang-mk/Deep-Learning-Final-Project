@@ -1,0 +1,16 @@
+{
+  "pages": 4472,
+  "pairs": 159600,
+  "rules": {
+    "correct": 139666,
+    "incorrect_join": 4929,
+    "incorrect_split": 15005,
+    "accuracy": 0.8751002506265664
+  },
+  "deployed": {
+    "correct": 151556,
+    "incorrect_join": 3590,
+    "incorrect_split": 4454,
+    "accuracy": 0.9495989974937343
+  }
+}

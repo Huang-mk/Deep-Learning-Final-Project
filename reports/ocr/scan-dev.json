@@ -1,0 +1,76 @@
+{
+  "revision": "48006ab1d7664796f86657afc402fdd757070b7c572abacf66aa5d1bc67db995",
+  "engine": "default",
+  "ablation": null,
+  "records": [
+    {
+      "path": "scan-dev-01.pdf",
+      "kind": "scan",
+      "split": "dev",
+      "pages": [
+        {
+          "ref": 358,
+          "hyp": 358,
+          "errors": 0,
+          "changes": [],
+          "seconds": 39.81,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9855,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 358,
+          "hyp": 358,
+          "errors": 0,
+          "changes": [],
+          "seconds": 36.31,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9849,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 358,
+          "hyp": 358,
+          "errors": 0,
+          "changes": [],
+          "seconds": 29.77,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 90,
+              "confidence": 0.9853,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 90,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 1074,
+        "hyp": 1074,
+        "errors": 0,
+        "changes": []
+      },
+      "sections": 3,
+      "seconds": 110.6,
+      "peak_rss_mib": 1799.2
+    }
+  ]
+}

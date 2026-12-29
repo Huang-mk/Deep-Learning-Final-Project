@@ -1,0 +1,352 @@
+{
+  "revision": "76e87544f394713bf3f249f67d82c2347b9184dfd4eb47705aaa40be3ce527d4",
+  "engine": "default",
+  "ablation": null,
+  "records": [
+    {
+      "path": "scan-test-05.pdf",
+      "kind": "scan",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 1,
+          "changes": [
+            {
+              "op": "replace",
+              "ref": "1",
+              "hyp": "I"
+            }
+          ],
+          "seconds": 51.89,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9859,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 1
+        },
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 0,
+          "changes": [],
+          "seconds": 23.25,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9856,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 0,
+          "changes": [],
+          "seconds": 52.87,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 90,
+              "confidence": 0.9859,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 90,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 1125,
+        "hyp": 1125,
+        "errors": 1,
+        "changes": [
+          {
+            "op": "replace",
+            "ref": "1",
+            "hyp": "I"
+          }
+        ]
+      },
+      "sections": 3,
+      "seconds": 130.97,
+      "peak_rss_mib": 2310.4
+    },
+    {
+      "path": "scan-test-06.pdf",
+      "kind": "scan",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 360,
+          "hyp": 360,
+          "errors": 1,
+          "changes": [
+            {
+              "op": "replace",
+              "ref": "1",
+              "hyp": "I"
+            }
+          ],
+          "seconds": 23.06,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9854,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 1
+        },
+        {
+          "ref": 360,
+          "hyp": 360,
+          "errors": 0,
+          "changes": [],
+          "seconds": 23.0,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9849,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 360,
+          "hyp": 360,
+          "errors": 0,
+          "changes": [],
+          "seconds": 25.4,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 270,
+              "confidence": 0.9853,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 270,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 1080,
+        "hyp": 1080,
+        "errors": 1,
+        "changes": [
+          {
+            "op": "replace",
+            "ref": "1",
+            "hyp": "I"
+          }
+        ]
+      },
+      "sections": 3,
+      "seconds": 73.47,
+      "peak_rss_mib": 2295.0
+    },
+    {
+      "path": "scan-test-07.pdf",
+      "kind": "scan",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 1,
+          "changes": [
+            {
+              "op": "replace",
+              "ref": "1",
+              "hyp": "I"
+            }
+          ],
+          "seconds": 22.31,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9864,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 1
+        },
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 0,
+          "changes": [],
+          "seconds": 21.68,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9858,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 0,
+          "changes": [],
+          "seconds": 21.82,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 90,
+              "confidence": 0.9864,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 90,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 1125,
+        "hyp": 1125,
+        "errors": 1,
+        "changes": [
+          {
+            "op": "replace",
+            "ref": "1",
+            "hyp": "I"
+          }
+        ]
+      },
+      "sections": 3,
+      "seconds": 68.17,
+      "peak_rss_mib": 2300.6
+    },
+    {
+      "path": "scan-test-08.pdf",
+      "kind": "scan",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 777,
+          "hyp": 776,
+          "errors": 1,
+          "changes": [
+            {
+              "op": "delete",
+              "ref": "1",
+              "hyp": ""
+            }
+          ],
+          "seconds": 27.49,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9846,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 777,
+          "hyp": 777,
+          "errors": 2,
+          "changes": [
+            {
+              "op": "insert",
+              "ref": "2",
+              "hyp": "_"
+            },
+            {
+              "op": "delete",
+              "ref": "6",
+              "hyp": "%"
+            }
+          ],
+          "seconds": 32.05,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9832,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 777,
+          "hyp": 777,
+          "errors": 0,
+          "changes": [],
+          "seconds": 22.58,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 180,
+              "confidence": 0.9845,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 180,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 2331,
+        "hyp": 2330,
+        "errors": 3,
+        "changes": [
+          {
+            "op": "delete",
+            "ref": "1",
+            "hyp": "S"
+          },
+          {
+            "op": "insert",
+            "ref": "2",
+            "hyp": "_"
+          },
+          {
+            "op": "delete",
+            "ref": "6",
+            "hyp": "%"
+          }
+        ]
+      },
+      "sections": 3,
+      "seconds": 84.72,
+      "peak_rss_mib": 2304.5
+    }
+  ]
+}

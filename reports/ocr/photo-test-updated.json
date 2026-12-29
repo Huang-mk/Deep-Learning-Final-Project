@@ -1,0 +1,211 @@
+{
+  "revision": "7c166159e19f45cdb835fd44904ec04ddd84d6ff5fe2c27330ea37b2362c66a7",
+  "engine": "default",
+  "ablation": null,
+  "records": [
+    {
+      "path": "photo-test-06.jpg",
+      "kind": "photo",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 360,
+          "hyp": 360,
+          "errors": 1,
+          "changes": [
+            {
+              "op": "replace",
+              "ref": "1",
+              "hyp": "一"
+            }
+          ],
+          "seconds": 18.44,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9806,
+              "enhanced": true,
+              "unwarped": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 1
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 360,
+        "hyp": 360,
+        "errors": 1,
+        "changes": [
+          {
+            "op": "replace",
+            "ref": "1",
+            "hyp": "一"
+          }
+        ]
+      },
+      "sections": 1,
+      "seconds": 20.06,
+      "peak_rss_mib": 1400.4
+    },
+    {
+      "path": "photo-test-07.jpg",
+      "kind": "photo",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 0,
+          "changes": [],
+          "seconds": 12.96,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9791,
+              "enhanced": true,
+              "unwarped": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 375,
+        "hyp": 375,
+        "errors": 0,
+        "changes": []
+      },
+      "sections": 1,
+      "seconds": 14.6,
+      "peak_rss_mib": 1653.7
+    },
+    {
+      "path": "photo-test-08.jpg",
+      "kind": "photo",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 777,
+          "hyp": 776,
+          "errors": 1,
+          "changes": [
+            {
+              "op": "delete",
+              "ref": "1",
+              "hyp": ""
+            }
+          ],
+          "seconds": 13.76,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 90,
+              "confidence": 0.9786,
+              "enhanced": true,
+              "unwarped": false
+            }
+          ],
+          "correct_angle": 90,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 777,
+        "hyp": 776,
+        "errors": 1,
+        "changes": [
+          {
+            "op": "delete",
+            "ref": "1",
+            "hyp": ""
+          }
+        ]
+      },
+      "sections": 1,
+      "seconds": 15.16,
+      "peak_rss_mib": 1646.5
+    },
+    {
+      "path": "photo-test-09.jpg",
+      "kind": "photo",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 358,
+          "hyp": 358,
+          "errors": 0,
+          "changes": [],
+          "seconds": 11.07,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 180,
+              "confidence": 0.9833,
+              "enhanced": true,
+              "unwarped": false
+            }
+          ],
+          "correct_angle": 180,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 358,
+        "hyp": 358,
+        "errors": 0,
+        "changes": []
+      },
+      "sections": 1,
+      "seconds": 12.47,
+      "peak_rss_mib": 1572.3
+    },
+    {
+      "path": "photo-test-10.jpg",
+      "kind": "photo",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 0,
+          "changes": [],
+          "seconds": 13.33,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 270,
+              "confidence": 0.9833,
+              "enhanced": true,
+              "unwarped": false
+            }
+          ],
+          "correct_angle": 270,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 375,
+        "hyp": 375,
+        "errors": 0,
+        "changes": []
+      },
+      "sections": 1,
+      "seconds": 14.78,
+      "peak_rss_mib": 1587.8
+    }
+  ]
+}

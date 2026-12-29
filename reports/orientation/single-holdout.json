@@ -1,0 +1,209 @@
+{
+  "n": 10,
+  "rotations_per_image": 4,
+  "classes_clockwise": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "confusion": [
+    [
+      8,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      8,
+      0,
+      1
+    ],
+    [
+      5,
+      1,
+      2,
+      2
+    ],
+    [
+      1,
+      1,
+      0,
+      8
+    ]
+  ],
+  "accuracy": 0.65,
+  "data": [
+    {
+      "source": "https://raw.githubusercontent.com/fh2019ustc/DocScanner/main/distorted/27_2%20copy.png",
+      "sha256": "565e9885993b104b04558bdb68f396697cd2351a988cd41b944c8cc64a325eb6",
+      "source_angle": 0,
+      "predicted": [
+        0,
+        90,
+        0,
+        270
+      ],
+      "confidence": [
+        0.92199,
+        0.81383,
+        0.96474,
+        0.81637
+      ]
+    },
+    {
+      "source": "https://raw.githubusercontent.com/fh2019ustc/DocScanner/main/distorted/42_2%20copy.png",
+      "sha256": "4af2fe45570283d31e3d9b8e6b2589a18ba228b9bad882328f8790a410b1911d",
+      "source_angle": 0,
+      "predicted": [
+        0,
+        90,
+        0,
+        270
+      ],
+      "confidence": [
+        0.97727,
+        0.94933,
+        0.4868,
+        0.95627
+      ]
+    },
+    {
+      "source": "https://raw.githubusercontent.com/fh2019ustc/DocGeoNet/main/distorted/63_2%20copy.png",
+      "sha256": "1cb06cb73cb9eb42215d708a41095580c5b367c7d25c7585d474dac719b96d83",
+      "source_angle": 0,
+      "predicted": [
+        0,
+        270,
+        0,
+        270
+      ],
+      "confidence": [
+        0.80344,
+        0.61146,
+        0.65963,
+        0.49781
+      ]
+    },
+    {
+      "source": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/151_in.png",
+      "sha256": "4ddf387d2e12257db7a5a18439b4d9a96f39dd2985dc0169523ac08f2a785cac",
+      "source_angle": 0,
+      "predicted": [
+        0,
+        90,
+        270,
+        270
+      ],
+      "confidence": [
+        0.47547,
+        0.8987,
+        0.54512,
+        0.36646
+      ]
+    },
+    {
+      "source": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/189_origin.png",
+      "sha256": "da81a0295d6eed1360bb084e8a7ef048d4809f9a7372d259d84b16e8b672d038",
+      "source_angle": 0,
+      "predicted": [
+        0,
+        90,
+        0,
+        90
+      ],
+      "confidence": [
+        0.39865,
+        0.40483,
+        0.6158,
+        0.46083
+      ]
+    },
+    {
+      "source": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/190_in.png",
+      "sha256": "734f8eb20e4cda96321c7504d31d3d23046d373663e1c28d845a00b02729ee85",
+      "source_angle": 0,
+      "predicted": [
+        90,
+        90,
+        0,
+        0
+      ],
+      "confidence": [
+        0.79072,
+        0.76016,
+        0.43253,
+        0.47111
+      ]
+    },
+    {
+      "source": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/208_in.png",
+      "sha256": "96dabcc331e3aadf4adf2afbc60f01b1e9ed48c7ba3550b936be1bd863db62c0",
+      "source_angle": 0,
+      "predicted": [
+        0,
+        90,
+        270,
+        270
+      ],
+      "confidence": [
+        0.83256,
+        0.33039,
+        0.37948,
+        0.74256
+      ]
+    },
+    {
+      "source": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/for_end2end.png",
+      "sha256": "4e1fd4bdb01ec30c23b0164fd257bb5092dc897f9990e144a24ecabcc86d518f",
+      "source_angle": 0,
+      "predicted": [
+        270,
+        0,
+        90,
+        270
+      ],
+      "confidence": [
+        0.62131,
+        0.34936,
+        0.59404,
+        0.60276
+      ]
+    },
+    {
+      "source": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/for_deshadowing.jpg",
+      "sha256": "0fb3ed825ecd17cd08b91d78e15c8f13f2a87f3121688008c20d280684d041d4",
+      "source_angle": 0,
+      "predicted": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "confidence": [
+        0.95735,
+        0.88591,
+        0.88253,
+        0.96808
+      ]
+    },
+    {
+      "source": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/for_appearance.png",
+      "sha256": "609b6300dea85dad6f02da938657bc64c3d3f69e5b628648e039b4d567e1941f",
+      "source_angle": 0,
+      "predicted": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "confidence": [
+        0.98448,
+        0.94741,
+        0.94826,
+        0.9635
+      ]
+    }
+  ]
+}

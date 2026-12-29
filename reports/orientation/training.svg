@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 634" width="1440" height="634">
+<rect width="1440" height="634" fill="#fff"/>
+<g font-family="Segoe UI, Microsoft YaHei, sans-serif">
+<text x="54" y="60" font-size="34" text-anchor="start" fill="#162f58" font-weight="700">文档方向分类  ·  MobileNetV3-Small</text>
+<text x="54" y="98" font-size="19" text-anchor="start" fill="#556986" font-weight="400">合成数据按模板分组  /  训练 9,600  ·  验证 1,200  ·  测试 1,200</text>
+<line x1="756" y1="90" x2="781" y2="90" stroke="#265de8" stroke-width="4"/>
+<text x="788" y="96" font-size="17" text-anchor="start" fill="#556986" font-weight="400">训练</text>
+<line x1="848" y1="90" x2="873" y2="90" stroke="#078672" stroke-width="4"/>
+<text x="880" y="96" font-size="17" text-anchor="start" fill="#556986" font-weight="400">验证</text>
+<text x="1374" y="66" font-size="39" text-anchor="end" fill="#265de8" font-weight="700">100.00%</text>
+<text x="1374" y="99" font-size="18" text-anchor="end" fill="#556986" font-weight="400">ONNX 整页测试准确率</text>
+<line x1="55" y1="126" x2="1384" y2="126" stroke="#dce5ee" stroke-width="1"/>
+<text x="90" y="176" font-size="23" text-anchor="start" fill="#162f58" font-weight="700">分类准确率</text>
+<line x1="90" y1="473.0" x2="430" y2="473.0" stroke="#dce5ee" stroke-width="1"/>
+<text x="78" y="479.0" font-size="15" text-anchor="end" fill="#556986" font-weight="400">76%</text>
+<line x1="90" y1="411.75" x2="430" y2="411.75" stroke="#dce5ee" stroke-width="1"/>
+<text x="78" y="417.75" font-size="15" text-anchor="end" fill="#556986" font-weight="400">82%</text>
+<line x1="90" y1="350.5" x2="430" y2="350.5" stroke="#dce5ee" stroke-width="1"/>
+<text x="78" y="356.5" font-size="15" text-anchor="end" fill="#556986" font-weight="400">88%</text>
+<line x1="90" y1="289.25" x2="430" y2="289.25" stroke="#dce5ee" stroke-width="1"/>
+<text x="78" y="295.25" font-size="15" text-anchor="end" fill="#556986" font-weight="400">94%</text>
+<line x1="90" y1="228.0" x2="430" y2="228.0" stroke="#dce5ee" stroke-width="1"/>
+<text x="78" y="234.0" font-size="15" text-anchor="end" fill="#556986" font-weight="400">100%</text>
+<text x="90.0" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">1</text>
+<text x="120.9090909090909" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">2</text>
+<text x="151.8181818181818" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">3</text>
+<text x="182.72727272727275" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">4</text>
+<text x="213.63636363636363" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">5</text>
+<text x="244.54545454545453" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">6</text>
+<text x="275.4545454545455" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">7</text>
+<text x="306.3636363636364" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">8</text>
+<text x="337.27272727272725" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">9</text>
+<text x="368.1818181818182" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">10</text>
+<text x="399.09090909090907" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">11</text>
+<text x="430.0" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">12</text>
+<text x="260.0" y="533" font-size="16" text-anchor="middle" fill="#556986" font-weight="400">训练轮次</text>
+<polyline points="90.00,445.57 120.91,238.95 151.82,233.53 182.73,230.23 213.64,230.23 244.55,230.34 275.45,230.34 306.36,228.96 337.27,229.28 368.18,229.17 399.09,228.64 430.00,228.96" stroke="#265de8" fill="none" stroke-width="3"/>
+<circle cx="90.00" cy="445.57" r="3.6" fill="#265de8"/>
+<circle cx="120.91" cy="238.95" r="3.6" fill="#265de8"/>
+<circle cx="151.82" cy="233.53" r="3.6" fill="#265de8"/>
+<circle cx="182.73" cy="230.23" r="3.6" fill="#265de8"/>
+<circle cx="213.64" cy="230.23" r="3.6" fill="#265de8"/>
+<circle cx="244.55" cy="230.34" r="3.6" fill="#265de8"/>
+<circle cx="275.45" cy="230.34" r="3.6" fill="#265de8"/>
+<circle cx="306.36" cy="228.96" r="3.6" fill="#265de8"/>
+<circle cx="337.27" cy="229.28" r="3.6" fill="#265de8"/>
+<circle cx="368.18" cy="229.17" r="3.6" fill="#265de8"/>
+<circle cx="399.09" cy="228.64" r="3.6" fill="#265de8"/>
+<circle cx="430.00" cy="228.96" r="3.6" fill="#265de8"/>
+<polyline points="90.00,228.85 120.91,229.70 151.82,228.00 182.73,228.00 213.64,228.00 244.55,228.00 275.45,228.00 306.36,228.00 337.27,228.00 368.18,228.00 399.09,228.00 430.00,228.00" stroke="#078672" fill="none" stroke-width="3"/>
+<circle cx="90.00" cy="228.85" r="3.6" fill="#078672"/>
+<circle cx="120.91" cy="229.70" r="3.6" fill="#078672"/>
+<circle cx="151.82" cy="228.00" r="3.6" fill="#078672"/>
+<circle cx="182.73" cy="228.00" r="3.6" fill="#078672"/>
+<circle cx="213.64" cy="228.00" r="3.6" fill="#078672"/>
+<circle cx="244.55" cy="228.00" r="3.6" fill="#078672"/>
+<circle cx="275.45" cy="228.00" r="3.6" fill="#078672"/>
+<circle cx="306.36" cy="228.00" r="3.6" fill="#078672"/>
+<circle cx="337.27" cy="228.00" r="3.6" fill="#078672"/>
+<circle cx="368.18" cy="228.00" r="3.6" fill="#078672"/>
+<circle cx="399.09" cy="228.00" r="3.6" fill="#078672"/>
+<circle cx="430.00" cy="228.00" r="3.6" fill="#078672"/>
+<text x="550" y="176" font-size="23" text-anchor="start" fill="#162f58" font-weight="700">交叉熵损失</text>
+<line x1="550" y1="473.0" x2="890" y2="473.0" stroke="#dce5ee" stroke-width="1"/>
+<text x="538" y="479.0" font-size="15" text-anchor="end" fill="#556986" font-weight="400">0.00</text>
+<line x1="550" y1="411.75" x2="890" y2="411.75" stroke="#dce5ee" stroke-width="1"/>
+<text x="538" y="417.75" font-size="15" text-anchor="end" fill="#556986" font-weight="400">0.15</text>
+<line x1="550" y1="350.5" x2="890" y2="350.5" stroke="#dce5ee" stroke-width="1"/>
+<text x="538" y="356.5" font-size="15" text-anchor="end" fill="#556986" font-weight="400">0.30</text>
+<line x1="550" y1="289.25" x2="890" y2="289.25" stroke="#dce5ee" stroke-width="1"/>
+<text x="538" y="295.25" font-size="15" text-anchor="end" fill="#556986" font-weight="400">0.45</text>
+<line x1="550" y1="228.0" x2="890" y2="228.0" stroke="#dce5ee" stroke-width="1"/>
+<text x="538" y="234.0" font-size="15" text-anchor="end" fill="#556986" font-weight="400">0.60</text>
+<text x="550.0" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">1</text>
+<text x="580.9090909090909" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">2</text>
+<text x="611.8181818181819" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">3</text>
+<text x="642.7272727272727" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">4</text>
+<text x="673.6363636363636" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">5</text>
+<text x="704.5454545454545" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">6</text>
+<text x="735.4545454545455" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">7</text>
+<text x="766.3636363636364" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">8</text>
+<text x="797.2727272727273" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">9</text>
+<text x="828.1818181818182" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">10</text>
+<text x="859.090909090909" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">11</text>
+<text x="890.0" y="500" font-size="15" text-anchor="middle" fill="#556986" font-weight="400">12</text>
+<text x="720.0" y="533" font-size="16" text-anchor="middle" fill="#556986" font-weight="400">训练轮次</text>
+<polyline points="550.00,245.98 580.91,422.11 611.82,430.39 642.73,433.93 673.64,434.00 704.55,434.22 735.45,434.37 766.36,435.90 797.27,435.99 828.18,436.13 859.09,436.49 890.00,436.46" stroke="#265de8" fill="none" stroke-width="3"/>
+<circle cx="550.00" cy="245.98" r="3.6" fill="#265de8"/>
+<circle cx="580.91" cy="422.11" r="3.6" fill="#265de8"/>
+<circle cx="611.82" cy="430.39" r="3.6" fill="#265de8"/>
+<circle cx="642.73" cy="433.93" r="3.6" fill="#265de8"/>
+<circle cx="673.64" cy="434.00" r="3.6" fill="#265de8"/>
+<circle cx="704.55" cy="434.22" r="3.6" fill="#265de8"/>
+<circle cx="735.45" cy="434.37" r="3.6" fill="#265de8"/>
+<circle cx="766.36" cy="435.90" r="3.6" fill="#265de8"/>
+<circle cx="797.27" cy="435.99" r="3.6" fill="#265de8"/>
+<circle cx="828.18" cy="436.13" r="3.6" fill="#265de8"/>
+<circle cx="859.09" cy="436.49" r="3.6" fill="#265de8"/>
+<circle cx="890.00" cy="436.46" r="3.6" fill="#265de8"/>
+<polyline points="550.00,457.41 580.91,461.09 611.82,464.99 642.73,465.18 673.64,466.90 704.55,465.61 735.45,467.42 766.36,467.53 797.27,467.34 828.18,467.56 859.09,467.55 890.00,467.44" stroke="#078672" fill="none" stroke-width="3"/>
+<circle cx="550.00" cy="457.41" r="3.6" fill="#078672"/>
+<circle cx="580.91" cy="461.09" r="3.6" fill="#078672"/>
+<circle cx="611.82" cy="464.99" r="3.6" fill="#078672"/>
+<circle cx="642.73" cy="465.18" r="3.6" fill="#078672"/>
+<circle cx="673.64" cy="466.90" r="3.6" fill="#078672"/>
+<circle cx="704.55" cy="465.61" r="3.6" fill="#078672"/>
+<circle cx="735.45" cy="467.42" r="3.6" fill="#078672"/>
+<circle cx="766.36" cy="467.53" r="3.6" fill="#078672"/>
+<circle cx="797.27" cy="467.34" r="3.6" fill="#078672"/>
+<circle cx="828.18" cy="467.56" r="3.6" fill="#078672"/>
+<circle cx="859.09" cy="467.55" r="3.6" fill="#078672"/>
+<circle cx="890.00" cy="467.44" r="3.6" fill="#078672"/>
+<text x="992" y="176" font-size="23" text-anchor="start" fill="#162f58" font-weight="700">测试集混淆矩阵</text>
+<text x="1220" y="533" font-size="16" text-anchor="middle" fill="#556986" font-weight="400">列为预测角度，行为真实角度</text>
+<text x="1054" y="264" font-size="17" text-anchor="end" fill="#556986" font-weight="400">0°</text>
+<text x="1107" y="216" font-size="17" text-anchor="middle" fill="#556986" font-weight="400">0°</text>
+<rect x="1070" y="227" width="72" height="60" fill="#265de8" rx="4"/>
+<text x="1106" y="264" font-size="20" text-anchor="middle" fill="white" font-weight="700">300</text>
+<rect x="1146" y="227" width="72" height="60" fill="#edf3fb" rx="4"/>
+<text x="1182" y="264" font-size="20" text-anchor="middle" fill="#556986" font-weight="700">0</text>
+<rect x="1222" y="227" width="72" height="60" fill="#edf3fb" rx="4"/>
+<text x="1258" y="264" font-size="20" text-anchor="middle" fill="#556986" font-weight="700">0</text>
+<rect x="1298" y="227" width="72" height="60" fill="#edf3fb" rx="4"/>
+<text x="1334" y="264" font-size="20" text-anchor="middle" fill="#556986" font-weight="700">0</text>
+<text x="1054" y="328" font-size="17" text-anchor="end" fill="#556986" font-weight="400">90°</text>
+<text x="1183" y="216" font-size="17" text-anchor="middle" fill="#556986" font-weight="400">90°</text>
+<rect x="1070" y="291" width="72" height="60" fill="#edf3fb" rx="4"/>
+<text x="1106" y="328" font-size="20" text-anchor="middle" fill="#556986" font-weight="700">0</text>
+<rect x="1146" y="291" width="72" height="60" fill="#265de8" rx="4"/>
+<text x="1182" y="328" font-size="20" text-anchor="middle" fill="white" font-weight="700">300</text>
+<rect x="1222" y="291" width="72" height="60" fill="#edf3fb" rx="4"/>
+<text x="1258" y="328" font-size="20" text-anchor="middle" fill="#556986" font-weight="700">0</text>
+<rect x="1298" y="291" width="72" height="60" fill="#edf3fb" rx="4"/>
+<text x="1334" y="328" font-size="20" text-anchor="middle" fill="#556986" font-weight="700">0</text>
+<text x="1054" y="392" font-size="17" text-anchor="end" fill="#556986" font-weight="400">180°</text>
+<text x="1259" y="216" font-size="17" text-anchor="middle" fill="#556986" font-weight="400">180°</text>
+<rect x="1070" y="355" width="72" height="60" fill="#edf3fb" rx="4"/>
+<text x="1106" y="392" font-size="20" text-anchor="middle" fill="#556986" font-weight="700">0</text>
+<rect x="1146" y="355" width="72" height="60" fill="#edf3fb" rx="4"/>
+<text x="1182" y="392" font-size="20" text-anchor="middle" fill="#556986" font-weight="700">0</text>
+<rect x="1222" y="355" width="72" height="60" fill="#265de8" rx="4"/>
+<text x="1258" y="392" font-size="20" text-anchor="middle" fill="white" font-weight="700">300</text>
+<rect x="1298" y="355" width="72" height="60" fill="#edf3fb" rx="4"/>
+<text x="1334" y="392" font-size="20" text-anchor="middle" fill="#556986" font-weight="700">0</text>
+<text x="1054" y="456" font-size="17" text-anchor="end" fill="#556986" font-weight="400">270°</text>
+<text x="1335" y="216" font-size="17" text-anchor="middle" fill="#556986" font-weight="400">270°</text>
+<rect x="1070" y="419" width="72" height="60" fill="#edf3fb" rx="4"/>
+<text x="1106" y="456" font-size="20" text-anchor="middle" fill="#556986" font-weight="700">0</text>
+<rect x="1146" y="419" width="72" height="60" fill="#edf3fb" rx="4"/>
+<text x="1182" y="456" font-size="20" text-anchor="middle" fill="#556986" font-weight="700">0</text>
+<rect x="1222" y="419" width="72" height="60" fill="#edf3fb" rx="4"/>
+<text x="1258" y="456" font-size="20" text-anchor="middle" fill="#556986" font-weight="700">0</text>
+<rect x="1298" y="419" width="72" height="60" fill="#265de8" rx="4"/>
+<text x="1334" y="456" font-size="20" text-anchor="middle" fill="white" font-weight="700">300</text>
+<line x1="55" y1="566" x2="1384" y2="566" stroke="#dce5ee" stroke-width="1"/>
+<text x="54" y="606" font-size="17" text-anchor="start" fill="#556986" font-weight="400">第 10 轮为验证集最优权重。训练使用标签平滑，验证使用硬标签。此图仅反映合成样本表现。</text>
+</g></svg>

@@ -1,0 +1,124 @@
+{
+  "n": 5,
+  "rotations_per_image": 4,
+  "classes_clockwise": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "confusion": [
+    [
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      4
+    ]
+  ],
+  "accuracy": 0.85,
+  "data": [
+    {
+      "source": "https://raw.githubusercontent.com/fh2019ustc/DocTr/main/distorted/25.jpg",
+      "sha256": "499ab2df97c00a6c26d79165baa452680ed3dea98a51f04447b7232848207c81",
+      "source_angle": 0,
+      "predicted": [
+        0,
+        90,
+        0,
+        270
+      ],
+      "confidence": [
+        0.90719,
+        0.85162,
+        0.75614,
+        0.53326
+      ]
+    },
+    {
+      "source": "https://raw.githubusercontent.com/fh2019ustc/DocTr/main/distorted/48_2%20copy.png",
+      "sha256": "350ea0448f654d368c01d4c1cb87727b65bf45be73e3d0c7245a3070b384a974",
+      "source_angle": 0,
+      "predicted": [
+        0,
+        270,
+        180,
+        270
+      ],
+      "confidence": [
+        0.84934,
+        0.83752,
+        0.85921,
+        0.47661
+      ]
+    },
+    {
+      "source": "https://raw.githubusercontent.com/fh2019ustc/DocTr/main/distorted/51_1%20copy.png",
+      "sha256": "5c5ea25296afc07073f0733b3a939108606d7bbfc2179c9b2a8f06a7e6666874",
+      "source_angle": 0,
+      "predicted": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "confidence": [
+        0.95768,
+        0.89985,
+        0.58907,
+        0.95045
+      ]
+    },
+    {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/imgs/demo_image/doc_test.jpg",
+      "sha256": "782cc71a2730020ea8da815de3e40a964b7f150c183d1f8c01dd211de9dcbcc4",
+      "source_angle": 0,
+      "predicted": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "confidence": [
+        0.88288,
+        0.70803,
+        0.79714,
+        0.90201
+      ]
+    },
+    {
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/imgs/demo_image/img_rot180_demo.jpg",
+      "sha256": "c5a77e031470e13878ff4f28a06ca843fd455d95c20b1b49b486681e346209ed",
+      "source_angle": 180,
+      "predicted": [
+        0,
+        90,
+        180,
+        90
+      ],
+      "confidence": [
+        0.43686,
+        0.44991,
+        0.34577,
+        0.52747
+      ]
+    }
+  ]
+}

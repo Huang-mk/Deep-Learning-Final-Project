@@ -1,0 +1,16 @@
+{
+  "revision": "5bb509e194c5c2e76ec9d581d4baae9d9427a7236518161e0453a780b71b62f9",
+  "engine": "default",
+  "ablation": null,
+  "records": [
+    {
+      "path": "encrypted-test-02.pdf",
+      "kind": "encrypted",
+      "split": "test",
+      "pages": [],
+      "rejected": "文件已加密，请使用解锁后的 PDF。",
+      "seconds": 0.0,
+      "peak_rss_mib": 0.0
+    }
+  ]
+}

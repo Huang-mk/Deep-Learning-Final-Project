@@ -1,0 +1,288 @@
+{
+  "dataset": "DocLayNet 1.0",
+  "seed": 3050,
+  "device": "cuda",
+  "pages": {
+    "val": 5942,
+    "train": 63101,
+    "test": 4472
+  },
+  "pairs": {
+    "train": 2169259,
+    "val": 210919,
+    "test": 159600
+  },
+  "classes": [
+    "different block",
+    "same block"
+  ],
+  "history": [
+    {
+      "accuracy": 0.9415937066078186,
+      "balanced_accuracy": 0.9324082944784458,
+      "correct_joins": 148327,
+      "wrong_joins": 4779,
+      "missed_joins": 7540,
+      "correct_splits": 50273
+    },
+    {
+      "accuracy": 0.9426130652427673,
+      "balanced_accuracy": 0.9321933183536436,
+      "correct_joins": 148696,
+      "wrong_joins": 4933,
+      "missed_joins": 7171,
+      "correct_splits": 50119
+    },
+    {
+      "accuracy": 0.9449836611747742,
+      "balanced_accuracy": 0.9338618689602709,
+      "correct_joins": 149185,
+      "wrong_joins": 4922,
+      "missed_joins": 6682,
+      "correct_splits": 50130
+    },
+    {
+      "accuracy": 0.9458323121070862,
+      "balanced_accuracy": 0.9381252367436426,
+      "correct_joins": 148736,
+      "wrong_joins": 4294,
+      "missed_joins": 7131,
+      "correct_splits": 50758
+    },
+    {
+      "accuracy": 0.9466193318367004,
+      "balanced_accuracy": 0.9367309194508435,
+      "correct_joins": 149230,
+      "wrong_joins": 4622,
+      "missed_joins": 6637,
+      "correct_splits": 50430
+    },
+    {
+      "accuracy": 0.9468706250190735,
+      "balanced_accuracy": 0.9372827760344032,
+      "correct_joins": 149218,
+      "wrong_joins": 4557,
+      "missed_joins": 6649,
+      "correct_splits": 50495
+    },
+    {
+      "accuracy": 0.9481507539749146,
+      "balanced_accuracy": 0.9359459769299259,
+      "correct_joins": 149863,
+      "wrong_joins": 4932,
+      "missed_joins": 6004,
+      "correct_splits": 50120
+    },
+    {
+      "accuracy": 0.9483593702316284,
+      "balanced_accuracy": 0.9365747030084322,
+      "correct_joins": 149824,
+      "wrong_joins": 4849,
+      "missed_joins": 6043,
+      "correct_splits": 50203
+    },
+    {
+      "accuracy": 0.9487528800964355,
+      "balanced_accuracy": 0.937575263028658,
+      "correct_joins": 149782,
+      "wrong_joins": 4724,
+      "missed_joins": 6085,
+      "correct_splits": 50328
+    },
+    {
+      "accuracy": 0.9494166374206543,
+      "balanced_accuracy": 0.9358743118508386,
+      "correct_joins": 150288,
+      "wrong_joins": 5090,
+      "missed_joins": 5579,
+      "correct_splits": 49962
+    },
+    {
+      "accuracy": 0.9505450129508972,
+      "balanced_accuracy": 0.9370959910782033,
+      "correct_joins": 150448,
+      "wrong_joins": 5012,
+      "missed_joins": 5419,
+      "correct_splits": 50040
+    },
+    {
+      "accuracy": 0.9511945843696594,
+      "balanced_accuracy": 0.9393917973859154,
+      "correct_joins": 150269,
+      "wrong_joins": 4696,
+      "missed_joins": 5598,
+      "correct_splits": 50356
+    },
+    {
+      "accuracy": 0.9508959054946899,
+      "balanced_accuracy": 0.9381440482981054,
+      "correct_joins": 150384,
+      "wrong_joins": 4874,
+      "missed_joins": 5483,
+      "correct_splits": 50178
+    },
+    {
+      "accuracy": 0.9505782127380371,
+      "balanced_accuracy": 0.9405491302075768,
+      "correct_joins": 149871,
+      "wrong_joins": 4428,
+      "missed_joins": 5996,
+      "correct_splits": 50624
+    },
+    {
+      "accuracy": 0.9489662051200867,
+      "balanced_accuracy": 0.9415908853854209,
+      "correct_joins": 149168,
+      "wrong_joins": 4065,
+      "missed_joins": 6699,
+      "correct_splits": 50987
+    },
+    {
+      "accuracy": 0.9507394433021545,
+      "balanced_accuracy": 0.9411575265730507,
+      "correct_joins": 149820,
+      "wrong_joins": 4343,
+      "missed_joins": 6047,
+      "correct_splits": 50709
+    },
+    {
+      "accuracy": 0.9512941241264343,
+      "balanced_accuracy": 0.9406927989126648,
+      "correct_joins": 150080,
+      "wrong_joins": 4486,
+      "missed_joins": 5787,
+      "correct_splits": 50566
+    },
+    {
+      "accuracy": 0.9498196244239807,
+      "balanced_accuracy": 0.9395717898440551,
+      "correct_joins": 149790,
+      "wrong_joins": 4507,
+      "missed_joins": 6077,
+      "correct_splits": 50545
+    },
+    {
+      "accuracy": 0.9504786729812622,
+      "balanced_accuracy": 0.9415391677119134,
+      "correct_joins": 149670,
+      "wrong_joins": 4248,
+      "missed_joins": 6197,
+      "correct_splits": 50804
+    },
+    {
+      "accuracy": 0.9506398439407349,
+      "balanced_accuracy": 0.9405027155422487,
+      "correct_joins": 149899,
+      "wrong_joins": 4443,
+      "missed_joins": 5968,
+      "correct_splits": 50609
+    },
+    {
+      "accuracy": 0.9503790736198425,
+      "balanced_accuracy": 0.9426584433154396,
+      "correct_joins": 149447,
+      "wrong_joins": 4046,
+      "missed_joins": 6420,
+      "correct_splits": 51006
+    },
+    {
+      "accuracy": 0.9516686797142029,
+      "balanced_accuracy": 0.9408933499671893,
+      "correct_joins": 150168,
+      "wrong_joins": 4495,
+      "missed_joins": 5699,
+      "correct_splits": 50557
+    },
+    {
+      "accuracy": 0.9514553546905518,
+      "balanced_accuracy": 0.9411895805561115,
+      "correct_joins": 150048,
+      "wrong_joins": 4420,
+      "missed_joins": 5819,
+      "correct_splits": 50632
+    },
+    {
+      "accuracy": 0.9500377178192139,
+      "balanced_accuracy": 0.941035230375413,
+      "correct_joins": 149612,
+      "wrong_joins": 4283,
+      "missed_joins": 6255,
+      "correct_splits": 50769
+    },
+    {
+      "accuracy": 0.950857937335968,
+      "balanced_accuracy": 0.9406091560321173,
+      "correct_joins": 149952,
+      "wrong_joins": 4450,
+      "missed_joins": 5915,
+      "correct_splits": 50602
+    },
+    {
+      "accuracy": 0.9509148597717285,
+      "balanced_accuracy": 0.9406593993075941,
+      "correct_joins": 149962,
+      "wrong_joins": 4448,
+      "missed_joins": 5905,
+      "correct_splits": 50604
+    },
+    {
+      "accuracy": 0.951038122177124,
+      "balanced_accuracy": 0.9403080937785588,
+      "correct_joins": 150062,
+      "wrong_joins": 4522,
+      "missed_joins": 5805,
+      "correct_splits": 50530
+    },
+    {
+      "accuracy": 0.950682520866394,
+      "balanced_accuracy": 0.9405257118512211,
+      "correct_joins": 149909,
+      "wrong_joins": 4444,
+      "missed_joins": 5958,
+      "correct_splits": 50608
+    },
+    {
+      "accuracy": 0.9513036012649536,
+      "balanced_accuracy": 0.9399179115847021,
+      "correct_joins": 150215,
+      "wrong_joins": 4619,
+      "missed_joins": 5652,
+      "correct_splits": 50433
+    },
+    {
+      "accuracy": 0.9513273239135742,
+      "balanced_accuracy": 0.9409913535300044,
+      "correct_joins": 150040,
+      "wrong_joins": 4439,
+      "missed_joins": 5827,
+      "correct_splits": 50613
+    },
+    {
+      "accuracy": 0.9512562155723572,
+      "balanced_accuracy": 0.9406965083030225,
+      "correct_joins": 150067,
+      "wrong_joins": 4481,
+      "missed_joins": 5800,
+      "correct_splits": 50571
+    },
+    {
+      "accuracy": 0.9512324929237366,
+      "balanced_accuracy": 0.9402340100993432,
+      "correct_joins": 150138,
+      "wrong_joins": 4557,
+      "missed_joins": 5729,
+      "correct_splits": 50495
+    }
+  ],
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "epoch": 22,
+  "test": {
+    "accuracy": 0.9520112872123718,
+    "balanced_accuracy": 0.9242006513053378,
+    "correct_joins": 122185,
+    "wrong_joins": 4221,
+    "missed_joins": 3438,
+    "correct_splits": 29756
+  },
+  "sha256": "da08d05288a0463d35a539d122b8e13aedd4bc533a4528bff87c9ff802eb92e5"
+}

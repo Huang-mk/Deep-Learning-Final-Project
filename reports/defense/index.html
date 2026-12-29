@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ScanStar · 文档处理实验与答辩讲稿</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9eff6;color:#142643;font:11pt/1.75 "Microsoft YaHei","Segoe UI",sans-serif}
+main{margin:auto}section{width:210mm;min-height:296mm;padding:15mm 17mm 20mm;background:white;margin:20px auto;position:relative;box-shadow:0 5px 16px #1c355314}
+header,footer{display:flex;justify-content:space-between;align-items:center;font-size:10pt;color:#55708d}
+header{padding-bottom:3mm;border-bottom:1px solid #cfdcec}header b{font:750 14pt "Segoe UI";color:#134ac3}
+footer{position:absolute;bottom:11mm;left:17mm;right:17mm;border-top:1px solid #dbe6f2;padding-top:2mm;font-size:9pt}
+h1,h2,h3,p,figure{margin:0}h1,h2{letter-spacing:-.035em;font-weight:700;line-height:1.35;margin:6mm 0 3mm}
+h1{font-size:29pt}h2{font-size:21pt}h3{font-size:12pt;margin:5mm 0 1mm}
+p{margin-top:2mm}p.intro{font-size:12pt;color:#364d6c}figure{margin:5mm 0 2mm}
+img{display:block;width:100%;border:1px solid #d9e4f0;border-radius:2mm}
+figcaption,small{color:#576d88;font-size:9.5pt;line-height:1.5;display:block;margin-top:2mm}
+strong{color:#164abb}aside{padding:3.5mm 4mm;background:#f0f5ff;border-left:3px solid #225dfa;margin-top:5mm}
+table{width:100%;border-collapse:collapse;margin:4mm 0 1mm;font-size:10.5pt}
+td,th{padding:1.4mm 2mm;text-align:left;border-bottom:1px solid #deE6f2;vertical-align:top}
+th{color:#214a93;background:#edf4ff}td:first-child{font-weight:600;white-space:nowrap}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin:5mm 0}
+.cards div{background:#f1f6fc;border-radius:2mm;padding:3mm 4mm;font-size:10pt}
+.cards b{color:#1146c1;font:700 19pt "Segoe UI",sans-serif;display:block}
+.together{display:grid;grid-template-columns:1fr 43mm;gap:7mm;margin-top:5mm}.together h3:first-child{margin-top:0}
+@page{size:A4;margin:0}@media print{body{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}section{margin:0;box-shadow:none;break-after:page}section:last-child{break-after:auto}}
+@media screen and (max-width:820px){section{width:100%;min-height:auto;margin:0 auto 15px;padding:24px 5% 70px}footer{left:5%;right:5%;bottom:16px}h1{font-size:23pt}h2{font-size:18pt}.cards{gap:6px}.cards div{padding:8px}.cards b{font-size:14pt}.together{display:block}.together img{max-width:200px;margin:18px auto}table{font-size:9pt}td,th{padding:6px 3px}td:first-child{white-space:normal}}
+</style>
+</head>
+<body><main>
+<section><header><b>ScanStar</b><span>深度学习课程设计　／　答辩讲稿</span></header>
+<h1>从一份图书馆报告开始</h1>
+<p class="intro">第一页有可以选中的文字和借阅表格，第二页是一张带噪声的扫描图。把这份报告交给 ScanStar，怎样让管理员继续改表、缩小附件，并核对扫描页上的数字？</p>
+<figure><img alt="ScanStar 首页的三个功能入口和上传区" src="home.png"><figcaption>首页选择工具后可拖入文件，也可直接点击“试用示例文件”。演示中的阅读数据为虚构内容。</figcaption></figure>
+<div class="cards"><div><b>3</b>文档处理工具</div><div><b>65</b>份合成测试材料</div><div><b>218</b>页文档或图片</div></div>
+<h3>一份文档怎样在系统里流转</h3>
+<p>Vue 页面通过 FastAPI 提交任务。服务器逐页判断哪些文字能直接提取，哪些区域需要 OCR。校对页和 Word 导出读取同一份文字块、坐标与表格结构。压缩分支直接处理 PDF 资源，保留原生文字和矢量路径。</p>
+<aside><strong>开场操作</strong>　先启动“PDF 转 Word”并选择示例。在等待两页转换时，讲解下一页的自训方向模型。整场演示使用脱敏样本。</aside>
+<footer><span>演示文件　fixtures/demo.pdf</span><span>01　/　06</span></footer></section>
+<section><header><b>ScanStar</b><span>自主训练　／　方向纠正</span></header>
+<h2>先判断整页方向，再识别每一行</h2>
+<p class="intro">倒置或横拍会让整段文字漏识。用 MobileNetV3-Small 做四分类，在检测文字之前确定需要转回的角度。</p>
+<figure><img alt="方向模型训练损失、验证准确率与混淆矩阵" src="../orientation/training.svg"><figcaption>RTX 3050 Laptop 训练 12 轮，按验证指标选择第 10 轮，导出 ONNX 后用 CPU 推理。</figcaption></figure>
+<h3>同一份原稿的四个方向只进入一个集合</h3>
+<p>先按模板把 3,000 张合成原稿按 8∶1∶1 分组，再分别生成四个旋转方向，得到 9,600 个训练样本、1,200 个验证样本和 1,200 个测试样本。训练中加入阴影、噪声、模糊和透视变化。</p>
+<table><thead><tr><th>测试来源</th><th>原稿数</th><th>单视角正确数</th><th>多视角正确数</th></tr></thead><tbody>
+<tr><td>合成原稿</td><td>300</td><td>1,200 / 1,200</td><td>1,200 / 1,200</td></tr>
+<tr><td>公开照片</td><td>10</td><td>26 / 40</td><td>40 / 40</td></tr></tbody></table>
+<p>多视角推理把四个方向的预测转回同一坐标系后求平均。公开实拍中仍有 28 次预测分数低于 0.65，界面提示用户检查方向，允许逐页旋转。</p>
+<aside><strong>答辩要点</strong>　独立训练的是方向分类器。文字检测、识别和版面分析使用预训练模型。公开照片只有 10 张，方向判对也可能漏掉细字。</aside>
+<footer><span>训练记录　reports/orientation</span><span>02　/　06</span></footer></section>
+<section><header><b>ScanStar</b><span>PDF 转 Word　／　可编辑性</span></header>
+<h2>给借阅表再加一行</h2>
+<p class="intro">原稿在左，实际导出的 DOCX 经 LibreOffice 渲染后显示在右。先看标题层级和跨行正文，再下载文件修改表格。</p>
+<figure><img src="word.png" alt="原始 PDF 和渲染后的 Word 并排预览"><figcaption>两个预览均取自实际文件。字体替换、行距和段落重排可能导致纵向位置变化。</figcaption></figure>
+<h3>如何恢复阅读顺序</h3>
+<p>按字符位置恢复原生文字，按列间空白和标题位置重排双栏。利用网格边界、对齐和跨行跨列关系生成 Word 表格。复杂图表与难以还原的公式局部保留图像，并在页面提示。</p>
+<h3>如何核实真的能编辑</h3>
+<p>在 16 页合成表格中，592 个网格位置与内容匹配，其中 580 个非空。Windows 本机另用 Microsoft Word 16.0 改写段落、插入一行、保存重开，验证修改仍在。</p>
+<aside><strong>现场操作</strong>　打开下载的 Word，在借阅表底部插入一行，输入“六月”。若演示机没有 Word，可展示附带的器材归还单原稿、DOCX 和预览。</aside>
+<footer><span>独立样本　reports/blind/inventory.docx</span><span>03　/　06</span></footer></section>
+<section><header><b>ScanStar</b><span>PDF 压缩　／　质量检查</span></header>
+<h2>减小附件，同时检查小字</h2>
+<p class="intro">在均衡档处理同一份示例，翻到第 2 页放大正文。左右拖动蓝色分隔线，对照同一位置的笔画边缘和纸面噪点。</p>
+<figure><img src="compress.png" alt="均衡压缩界面，放大第二页后对比文字"><figcaption>示例节省 68.2%。下面给出另外 4 份清晰合成扫描件的文件级中位数。</figcaption></figure>
+<div class="cards"><div><b>17.71%</b>无损档节省中位数</div><div><b>45.26%</b>均衡档节省中位数</div><div><b>54.07%</b>强力档节省中位数</div></div>
+<p>压缩器先去掉重复资源，按图像类型选择编码，再对输出文件逐页核对尺寸、可提取文字、结构相似度和边缘误差。抽取扫描页文字密集区比较识别结果。质量未通过时保留问题页原图，必要时退回更轻的档位或直接交付原件。</p>
+<aside><strong>如何证明质量</strong>　25 份 PDF 共 88 页在相同渲染条件下无损像素一致。4 份扫描件对照 5,661 字真值，两种有损档的编辑数均从 14 次变为 12 次。样本不足以说明压缩会提高识别率。</aside>
+<footer><span>逐份记录　reports/compression/test.json</span><span>04　/　06</span></footer></section>
+<section><header><b>ScanStar</b><span>OCR　／　交互校对</span></header>
+<h2>改过的字怎样进入最终文档</h2>
+<p class="intro">点击原稿定位文字，保存修改，再打开导出的 TXT 和 Word 核对同一处文字。</p>
+<figure><img src="ocr.png" alt="左侧文字定位与右侧对照修改"><figcaption>浏览器测试手动写入了 ScanStar test 123，用于验证修改后的文字确实进入下载文件。</figcaption></figure>
+<h3>一次只改变一个处理步骤，观察字符错误率</h3>
+<table><thead><tr><th>干预</th><th>合成开发图</th><th>关闭时</th><th>启用后</th></tr></thead><tbody>
+<tr><td>纠正方向</td><td>3 张旋转图</td><td>80.84%</td><td>0.20%</td></tr>
+<tr><td>几何与光照校正</td><td>5 张原尺寸图</td><td>0.80%</td><td>0.13%</td></tr>
+<tr><td>低置信度复识</td><td>5 张原尺寸图</td><td>0.45%</td><td>0.13%</td></tr>
+<tr><td>低置信度复识</td><td>3 张缩小图</td><td>1.13%</td><td>1.13%</td></tr>
+</tbody></table>
+<aside><strong>失败案例</strong>　模糊后丢失的笔画很难靠放大恢复。数字行存在多个候选时保留原文，交由用户核对。完全漏掉的文字行不会触发置信度提醒。</aside>
+<footer><span>消融实验　reports/ablation</span><span>05　/　06</span></footer></section>
+<section><header><b>ScanStar</b><span>验收结论　／　答辩问答</span></header>
+<h2>哪些结果已经验证，哪些还要复核</h2>
+<table><thead><tr><th>证据</th><th>当前观测</th><th>范围</th></tr></thead><tbody>
+<tr><td>原生正文转 Word</td><td>8,980 字零差异</td><td>20 页合成回归</td></tr>
+<tr><td>清晰扫描转 Word</td><td>5,661 字有 6 处差异</td><td>12 页合成回归</td></tr>
+<tr><td>补充盲测</td><td>484 字零差异，表格 15 / 15</td><td>3 份新编文档</td></tr>
+<tr><td>稳定性</td><td>177.72 秒，峰值 2,276.3 MiB</td><td>连续 30 页混合文档</td></tr>
+</tbody></table>
+<p>字符得分忽略空白并做 Unicode 规范化。原测试集出现的问题已用于修正程序，按回归报告。补充盲测在首次运行前固定真值，复核时仍发现局部留白与字重差异。</p>
+<div class="together"><div>
+<h3>手机拍照是否达到 92%？</h3>
+<p>尚无代表性的手机整页样本支持这一结论。在 8 张公开实拍照片的 22 个英文区域中，自动展平和细字检测将 964 个参考字符的编辑数从 395 降到 5。99.48% 是同一批局部样本的复测成绩。</p>
+<h3>手机端能做什么？</h3>
+<p>电脑运行本地服务，手机在同一可信网络扫码。右图为触控视口模拟。已在本机核对二维码和局域网入口，仍需真机测试相册选取、校对和下载。</p>
+<h3>怎样控制有限显存？</h3>
+<p>训练使用独立 CUDA 环境，交互应用逐页调度，方向模型通过 ONNX Runtime 运行，Paddle 模型按需加载并在 CPU 上推理。</p>
+</div><img src="mobile.png" alt="390 像素触控视口的文字定位"></div>
+<aside><strong>最后展示</strong>　打开补充盲测目录，选择一份原稿和对应的 Word。演示结束后清理任务。局域网演示使用 HTTP，正式部署前需加入 HTTPS 和身份认证。</aside>
+<footer><span>结果索引　reports/README.md　·　实拍记录　reports/real</span><span>06　/　06</span></footer></section>
+</main></body></html>

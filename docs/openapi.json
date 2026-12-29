@@ -1,0 +1,1515 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "ScanStar 文档服务",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/v1/analyze": {
+      "post": {
+        "summary": "分析文件",
+        "operationId": "analyze",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_analyze"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TaskView"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/compress": {
+      "post": {
+        "summary": "压缩 PDF",
+        "operationId": "compress",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_compress"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TaskView"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/ocr": {
+      "post": {
+        "summary": "识别文字",
+        "operationId": "ocr",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_ocr"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TaskView"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/pdf-to-word": {
+      "post": {
+        "summary": "转换 Word",
+        "operationId": "pdf_to_word",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_pdf_to_word"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TaskView"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/tasks/{id}": {
+      "get": {
+        "summary": "查看进度与结果",
+        "operationId": "get_job_api_v1_tasks__id__get",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TaskView"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "取消任务并移除文件",
+        "operationId": "delete_api_v1_tasks__id__delete",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Successful Response"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/tasks/{id}/content": {
+      "patch": {
+        "summary": "保存文字校对",
+        "operationId": "edit_api_v1_tasks__id__content_patch",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Changes"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TaskView"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/tasks/{id}/export": {
+      "post": {
+        "summary": "导出校对后的文件",
+        "operationId": "export_api_v1_tasks__id__export_post",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Export"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TaskView"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/tasks/{id}/reprocess": {
+      "post": {
+        "summary": "旋转并重新识别所选页",
+        "operationId": "reprocess_api_v1_tasks__id__reprocess_post",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Reprocess"
+              }
+            }
+          }
+        },
+        "responses": {
+          "202": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TaskView"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/tasks/{id}/source": {
+      "get": {
+        "summary": "读取原件",
+        "operationId": "source_api_v1_tasks__id__source_get",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/octet-stream": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/tasks/{id}/preview": {
+      "get": {
+        "summary": "预览处理后 PDF",
+        "operationId": "preview_api_v1_tasks__id__preview_get",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Id"
+            }
+          },
+          {
+            "name": "version",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "enum": [
+                "default",
+                "target"
+              ],
+              "type": "string",
+              "default": "default",
+              "title": "Version"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/pdf": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/tasks/{id}/download": {
+      "get": {
+        "summary": "下载处理结果",
+        "operationId": "download_api_v1_tasks__id__download_get",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Id"
+            }
+          },
+          {
+            "name": "version",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "enum": [
+                "default",
+                "target"
+              ],
+              "type": "string",
+              "default": "default",
+              "title": "Version"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/octet-stream": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/qr.png": {
+      "get": {
+        "summary": "局域网演示二维码",
+        "operationId": "qr_api_v1_qr_png_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "image/png": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/demo.pdf": {
+      "get": {
+        "summary": "示例 PDF",
+        "operationId": "demo_api_v1_demo_pdf_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/pdf": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/health": {
+      "get": {
+        "summary": "本机服务状态",
+        "operationId": "health_api_v1_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Health"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Analysis": {
+        "properties": {
+          "image_count": {
+            "type": "integer",
+            "title": "Image Count"
+          },
+          "image_bytes": {
+            "type": "integer",
+            "title": "Image Bytes"
+          },
+          "text_bytes": {
+            "type": "integer",
+            "title": "Text Bytes",
+            "description": "页面内容流的压缩字节估计，包含绘图指令"
+          },
+          "duplicate_count": {
+            "type": "integer",
+            "title": "Duplicate Count"
+          },
+          "savings_estimate": {
+            "type": "number",
+            "title": "Savings Estimate"
+          },
+          "images": {
+            "items": {
+              "$ref": "#/components/schemas/ImageInfo"
+            },
+            "type": "array",
+            "title": "Images"
+          }
+        },
+        "type": "object",
+        "required": [
+          "image_count",
+          "image_bytes",
+          "text_bytes",
+          "duplicate_count",
+          "savings_estimate",
+          "images"
+        ],
+        "title": "Analysis"
+      },
+      "Body_analyze": {
+        "properties": {
+          "file": {
+            "type": "string",
+            "format": "binary",
+            "contentMediaType": "application/octet-stream",
+            "title": "File"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "lossless",
+              "balanced",
+              "strong"
+            ],
+            "title": "Mode",
+            "default": "balanced"
+          },
+          "unwarp": {
+            "type": "boolean",
+            "title": "Unwarp",
+            "default": false
+          },
+          "ocr_mode": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "smart",
+              "accurate"
+            ],
+            "title": "Ocr Mode",
+            "default": "smart"
+          },
+          "target_bytes": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 104857600.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Bytes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "title": "Body_analyze"
+      },
+      "Body_compress": {
+        "properties": {
+          "file": {
+            "type": "string",
+            "format": "binary",
+            "contentMediaType": "application/octet-stream",
+            "title": "File"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "lossless",
+              "balanced",
+              "strong"
+            ],
+            "title": "Mode",
+            "default": "balanced"
+          },
+          "unwarp": {
+            "type": "boolean",
+            "title": "Unwarp",
+            "default": false
+          },
+          "ocr_mode": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "smart",
+              "accurate"
+            ],
+            "title": "Ocr Mode",
+            "default": "smart"
+          },
+          "target_bytes": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 104857600.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Bytes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "title": "Body_compress"
+      },
+      "Body_ocr": {
+        "properties": {
+          "file": {
+            "type": "string",
+            "format": "binary",
+            "contentMediaType": "application/octet-stream",
+            "title": "File"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "lossless",
+              "balanced",
+              "strong"
+            ],
+            "title": "Mode",
+            "default": "balanced"
+          },
+          "unwarp": {
+            "type": "boolean",
+            "title": "Unwarp",
+            "default": false
+          },
+          "ocr_mode": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "smart",
+              "accurate"
+            ],
+            "title": "Ocr Mode",
+            "default": "smart"
+          },
+          "target_bytes": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 104857600.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Bytes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "title": "Body_ocr"
+      },
+      "Body_pdf_to_word": {
+        "properties": {
+          "file": {
+            "type": "string",
+            "format": "binary",
+            "contentMediaType": "application/octet-stream",
+            "title": "File"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "lossless",
+              "balanced",
+              "strong"
+            ],
+            "title": "Mode",
+            "default": "balanced"
+          },
+          "unwarp": {
+            "type": "boolean",
+            "title": "Unwarp",
+            "default": false
+          },
+          "ocr_mode": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "smart",
+              "accurate"
+            ],
+            "title": "Ocr Mode",
+            "default": "smart"
+          },
+          "target_bytes": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 104857600.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Bytes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "title": "Body_pdf_to_word"
+      },
+      "Changes": {
+        "properties": {
+          "edits": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "maxProperties": 10000,
+            "title": "Edits"
+          }
+        },
+        "type": "object",
+        "required": [
+          "edits"
+        ],
+        "title": "Changes"
+      },
+      "Export": {
+        "properties": {
+          "format": {
+            "type": "string",
+            "enum": [
+              "docx",
+              "txt"
+            ],
+            "title": "Format"
+          }
+        },
+        "type": "object",
+        "required": [
+          "format"
+        ],
+        "title": "Export"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "Health": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "const": "ok",
+            "title": "Status"
+          },
+          "orientation": {
+            "type": "boolean",
+            "title": "Orientation"
+          },
+          "paddle": {
+            "type": "boolean",
+            "title": "Paddle"
+          },
+          "lan": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lan"
+          }
+        },
+        "type": "object",
+        "required": [
+          "status",
+          "orientation",
+          "paddle",
+          "lan"
+        ],
+        "title": "Health"
+      },
+      "ImageInfo": {
+        "properties": {
+          "width": {
+            "type": "integer",
+            "title": "Width"
+          },
+          "height": {
+            "type": "integer",
+            "title": "Height"
+          },
+          "format": {
+            "type": "string",
+            "title": "Format"
+          },
+          "bytes": {
+            "type": "integer",
+            "title": "Bytes"
+          },
+          "page": {
+            "type": "integer",
+            "title": "Page"
+          }
+        },
+        "type": "object",
+        "required": [
+          "width",
+          "height",
+          "format",
+          "bytes",
+          "page"
+        ],
+        "title": "ImageInfo"
+      },
+      "LayoutCheck": {
+        "properties": {
+          "page": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Page"
+          },
+          "pixels_equal": {
+            "type": "boolean",
+            "title": "Pixels Equal",
+            "description": "本机原稿与 DOCX 预览按最高 108 dpi、长边最多 1400 像素渲染的 RGB 是否相同"
+          },
+          "positioned": {
+            "type": "boolean",
+            "title": "Positioned"
+          },
+          "raster_text": {
+            "type": "boolean",
+            "title": "Raster Text",
+            "description": "部分特殊符号或图中文字作为图形保留"
+          },
+          "editable_chars": {
+            "type": "integer",
+            "title": "Editable Chars",
+            "description": "导出为文字的非空白字符数，包含表格"
+          },
+          "tables": {
+            "type": "integer",
+            "title": "Tables",
+            "description": "原生 Word 表格数"
+          },
+          "graphics": {
+            "type": "boolean",
+            "title": "Graphics"
+          }
+        },
+        "type": "object",
+        "required": [
+          "page",
+          "pixels_equal",
+          "positioned",
+          "raster_text",
+          "editable_chars",
+          "tables",
+          "graphics"
+        ],
+        "title": "LayoutCheck"
+      },
+      "Output": {
+        "properties": {
+          "size": {
+            "type": "integer",
+            "title": "Size"
+          },
+          "format": {
+            "type": "string",
+            "enum": [
+              "docx",
+              "pdf",
+              "txt"
+            ],
+            "title": "Format"
+          },
+          "preview": {
+            "type": "boolean",
+            "title": "Preview"
+          },
+          "ratio": {
+            "type": "number",
+            "title": "Ratio"
+          },
+          "mode": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "lossless",
+                  "balanced",
+                  "strong",
+                  "original"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mode"
+          },
+          "checks": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/PageQuality"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Checks"
+          },
+          "layout_checks": {
+            "anyOf": [
+              {
+                "items": {
+                  "$ref": "#/components/schemas/LayoutCheck"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Layout Checks"
+          },
+          "target_bytes": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Bytes"
+          },
+          "target_met": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Target Met"
+          },
+          "target_version": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/SizeVersion"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "size",
+          "format",
+          "preview",
+          "ratio"
+        ],
+        "title": "Output"
+      },
+      "Page": {
+        "properties": {
+          "width": {
+            "type": "number",
+            "title": "Width"
+          },
+          "height": {
+            "type": "number",
+            "title": "Height"
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          },
+          "processing": {
+            "items": {
+              "$ref": "#/components/schemas/Processing"
+            },
+            "type": "array",
+            "title": "Processing"
+          },
+          "blocks": {
+            "items": {
+              "$ref": "#/components/schemas/TextBlock"
+            },
+            "type": "array",
+            "title": "Blocks"
+          }
+        },
+        "type": "object",
+        "required": [
+          "width",
+          "height",
+          "warnings",
+          "processing",
+          "blocks"
+        ],
+        "title": "Page"
+      },
+      "PageQuality": {
+        "properties": {
+          "page": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Page"
+          },
+          "ssim": {
+            "type": "number",
+            "title": "Ssim"
+          },
+          "drift": {
+            "type": "number",
+            "title": "Drift",
+            "description": "抽样 OCR 文本变化比例"
+          },
+          "edge_error": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Edge Error"
+          }
+        },
+        "type": "object",
+        "required": [
+          "page",
+          "ssim",
+          "drift"
+        ],
+        "title": "PageQuality"
+      },
+      "Processing": {
+        "properties": {
+          "rotation": {
+            "type": "integer",
+            "title": "Rotation"
+          },
+          "confidence": {
+            "type": "number",
+            "title": "Confidence"
+          },
+          "enhanced": {
+            "type": "boolean",
+            "title": "Enhanced"
+          },
+          "unwarped": {
+            "type": "boolean",
+            "title": "Unwarped",
+            "default": false
+          },
+          "engine": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Engine"
+          },
+          "recovered_lines": {
+            "type": "integer",
+            "title": "Recovered Lines",
+            "default": 0
+          }
+        },
+        "type": "object",
+        "required": [
+          "rotation",
+          "confidence",
+          "enhanced"
+        ],
+        "title": "Processing"
+      },
+      "Reprocess": {
+        "properties": {
+          "page": {
+            "type": "integer",
+            "minimum": 0.0,
+            "title": "Page"
+          },
+          "rotation": {
+            "type": "integer",
+            "enum": [
+              0,
+              90,
+              180,
+              270
+            ],
+            "title": "Rotation"
+          }
+        },
+        "type": "object",
+        "required": [
+          "page",
+          "rotation"
+        ],
+        "title": "Reprocess"
+      },
+      "SizeVersion": {
+        "properties": {
+          "size": {
+            "type": "integer",
+            "title": "Size"
+          },
+          "checks": {
+            "items": {
+              "$ref": "#/components/schemas/PageQuality"
+            },
+            "type": "array",
+            "title": "Checks"
+          }
+        },
+        "type": "object",
+        "required": [
+          "size",
+          "checks"
+        ],
+        "title": "SizeVersion"
+      },
+      "TaskView": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "filename": {
+            "type": "string",
+            "title": "Filename"
+          },
+          "ocr_mode": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "smart",
+              "accurate"
+            ],
+            "title": "Ocr Mode",
+            "default": "smart"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "pdf-to-word",
+              "compress",
+              "ocr",
+              "analyze"
+            ],
+            "title": "Kind"
+          },
+          "size": {
+            "type": "integer",
+            "title": "Size"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "queued",
+              "running",
+              "done",
+              "failed"
+            ],
+            "title": "Status"
+          },
+          "progress": {
+            "type": "integer",
+            "maximum": 100.0,
+            "minimum": 0.0,
+            "title": "Progress"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          },
+          "page_count": {
+            "type": "integer",
+            "title": "Page Count"
+          },
+          "analysis": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Analysis"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Warnings"
+          },
+          "pages": {
+            "items": {
+              "$ref": "#/components/schemas/Page"
+            },
+            "type": "array",
+            "title": "Pages"
+          },
+          "elapsed": {
+            "type": "number",
+            "title": "Elapsed"
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Error"
+          },
+          "recoverable": {
+            "type": "boolean",
+            "title": "Recoverable",
+            "description": "导出或重识别出错，校对内容仍可编辑和重试",
+            "default": false
+          },
+          "result": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Output"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "filename",
+          "kind",
+          "size",
+          "status",
+          "progress",
+          "message",
+          "page_count",
+          "analysis",
+          "warnings",
+          "pages",
+          "elapsed"
+        ],
+        "title": "TaskView"
+      },
+      "TextBlock": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "type": {
+            "type": "string",
+            "title": "Type"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "bbox": {
+            "prefixItems": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              },
+              {
+                "type": "number"
+              }
+            ],
+            "type": "array",
+            "maxItems": 4,
+            "minItems": 4,
+            "title": "Bbox",
+            "description": "原页面左上为原点，顺序为左、上、右、下"
+          },
+          "confidence": {
+            "type": "number",
+            "title": "Confidence"
+          },
+          "candidates": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Candidates"
+          },
+          "edited": {
+            "type": "boolean",
+            "title": "Edited"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "type",
+          "text",
+          "bbox",
+          "confidence",
+          "candidates",
+          "edited"
+        ],
+        "title": "TextBlock"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

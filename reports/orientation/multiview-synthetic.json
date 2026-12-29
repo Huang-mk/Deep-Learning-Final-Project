@@ -1,0 +1,44 @@
+{
+  "onnx_sha256": "a08431af9e34804f1c10547c3fe44ea2278965a46c4dd7e886caa29974c50bdb",
+  "n_originals": 300,
+  "n_views": 1200,
+  "classes_clockwise": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "confusion": [
+    [
+      300,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      300,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      300,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      300
+    ]
+  ],
+  "accuracy": 1.0,
+  "threshold": 0.65,
+  "below_threshold": 0,
+  "keep_input_if_uncertain": 1.0,
+  "latency_median_ms": 8.407,
+  "latency_p95_ms": 12.834,
+  "examples": []
+}

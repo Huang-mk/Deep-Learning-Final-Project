@@ -1,0 +1,1 @@
+"""ScanStar document processing service."""

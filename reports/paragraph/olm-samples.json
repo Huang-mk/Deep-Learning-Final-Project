@@ -1,0 +1,50 @@
+[
+  {
+    "path": "multi_column/0005784d0d255f6652180433936fa2998188_page_1_pg1.pdf",
+    "sha256": "3ab9f78fb3cd0b0f869a919b1157d44ce1073c51852bff4d11068ce1769cd491"
+  },
+  {
+    "path": "multi_column/0005784d0d255f6652180433936fa2998188_page_4_pg1.pdf",
+    "sha256": "9e03c993f563d99952715637a15af5d1b14f6610af48aa0c855b2bcf064b35f2"
+  },
+  {
+    "path": "multi_column/00187fe0533b1e8ddc748adab4924b6f7099_page_10_pg1.pdf",
+    "sha256": "7e7ab14b601b735d864ca323359b6b0f162a7143556e59d228fc388420143d88"
+  },
+  {
+    "path": "headers_footers/0058e04004009cc0df75aab998d3e107dc646b46_page_1_processed.pdf",
+    "sha256": "7964dba3ca3d42eae2c5e48b5d4bcc9e344e8a4b4999b9caaab6f4a4218deaa7"
+  },
+  {
+    "path": "headers_footers/006c33b9244de3ff296633d1cb446a8fb8a5eca1_page_10_processed.pdf",
+    "sha256": "7ace6a1ed1e239a540f0813d7e0cb5e6e69b15951633af1fc0078aaa47c172fc"
+  },
+  {
+    "path": "headers_footers/008086eec0621732163bc07b8aca9fe02e6954af_page_2_processed.pdf",
+    "sha256": "16caa737d2ca8ac4b5f89924b44e7bbcb45ebabcdb0fc4709d83071ae948e3b6"
+  },
+  {
+    "path": "multi_column/0083fb2109e58be50aec2eca07fcbfe1230b_page_1_pg1.pdf",
+    "sha256": "4c85f76dae5d17106e6cfe4fea1208eeff62b75c902e3ab2323c2cf80a9d9c83"
+  },
+  {
+    "path": "headers_footers/00c67a6c7c38a95cd639846dbf764936713de0d9_page_12_processed.pdf",
+    "sha256": "64ad7d1437c0ff407c197f3a415c82637358f2ff6108e456893077e1f306ea3f"
+  },
+  {
+    "path": "old_scans/1.pdf",
+    "sha256": "c4f7da14c6d0f97576d6346996ede92d7a190f7c6cf5cd191ab4388fbd8d55f5"
+  },
+  {
+    "path": "old_scans/10.pdf",
+    "sha256": "242ef89e604531048eead50adbe2d7dd686576192982b4976b54fa2cc45e966d"
+  },
+  {
+    "path": "old_scans/11.pdf",
+    "sha256": "42655b09a4b053665df7401a857ecf9538791524c71db79cc431c646848dc4aa"
+  },
+  {
+    "path": "old_scans/12.pdf",
+    "sha256": "0f6c889f19c5d991dac275ebd83bed26802a167d9f7fb526ac7d57bd15063f7f"
+  }
+]

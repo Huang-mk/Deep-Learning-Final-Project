@@ -1,0 +1,44 @@
+{
+  "revision": "48006ab1d7664796f86657afc402fdd757070b7c572abacf66aa5d1bc67db995",
+  "engine": "default",
+  "ablation": null,
+  "records": [
+    {
+      "path": "photo-dev-01.jpg",
+      "kind": "photo",
+      "split": "dev",
+      "pages": [
+        {
+          "ref": 358,
+          "hyp": 358,
+          "errors": 0,
+          "changes": [],
+          "seconds": 20.63,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9844,
+              "enhanced": true
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        }
+      ],
+      "preview": [
+        "排版后页数从 1 页变为 2 页，请核对分页。"
+      ],
+      "has_preview": true,
+      "docx": {
+        "ref": 358,
+        "hyp": 358,
+        "errors": 0,
+        "changes": []
+      },
+      "sections": 1,
+      "seconds": 23.03,
+      "peak_rss_mib": 1601.4
+    }
+  ]
+}

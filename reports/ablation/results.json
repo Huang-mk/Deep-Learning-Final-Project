@@ -1,0 +1,1388 @@
+{
+  "revision": "1cb71041182f9bb44de0ef129fb4d69d467137bf53e11334c16f8f9424add848",
+  "source": "synthetic development pages",
+  "records": [
+    {
+      "filename": "photo-dev-01.jpg",
+      "source_sha256": "b5eb3c3aa98a46a310d71ae39a4f383ee1a9b020493de2871a17ead7a3926574",
+      "scale": 1.0,
+      "angle": 0,
+      "size": [
+        1250,
+        1769
+      ],
+      "full": {
+        "chars": 358,
+        "predicted": 358,
+        "errors": 0,
+        "edits": {},
+        "examples": [],
+        "cer": 0.0,
+        "seconds": 26.546,
+        "retry_seconds": 0.001,
+        "processing": {
+          "rotation": 0,
+          "confidence": 0.9844,
+          "enhanced": true
+        },
+        "warnings": [],
+        "alternatives": [],
+        "first": {
+          "chars": 358,
+          "predicted": 358,
+          "errors": 0,
+          "edits": {},
+          "examples": [],
+          "cer": 0.0
+        }
+      },
+      "no_enhancement": {
+        "chars": 358,
+        "predicted": 357,
+        "errors": 1,
+        "edits": {
+          "delete": 1
+        },
+        "examples": [
+          {
+            "op": "delete",
+            "reference": "订说明。1",
+            "hypothesis": "订说明。",
+            "position": 357
+          }
+        ],
+        "cer": 0.002793,
+        "seconds": 15.984,
+        "retry_seconds": 0.0,
+        "processing": {
+          "rotation": 0,
+          "confidence": 0.9844,
+          "enhanced": false
+        },
+        "warnings": [],
+        "alternatives": [],
+        "first": {
+          "chars": 358,
+          "predicted": 357,
+          "errors": 1,
+          "edits": {
+            "delete": 1
+          },
+          "examples": [
+            {
+              "op": "delete",
+              "reference": "订说明。1",
+              "hypothesis": "订说明。",
+              "position": 357
+            }
+          ],
+          "cer": 0.002793
+        }
+      }
+    },
+    {
+      "filename": "photo-dev-02.jpg",
+      "source_sha256": "69619ada49345ca074aad3657d21dfe78783e0461e402c9f9bc5924ac4f95256",
+      "scale": 1.0,
+      "angle": 0,
+      "size": [
+        1250,
+        1769
+      ],
+      "full": {
+        "chars": 375,
+        "predicted": 375,
+        "errors": 0,
+        "edits": {},
+        "examples": [],
+        "cer": 0.0,
+        "seconds": 17.777,
+        "retry_seconds": 0.0,
+        "processing": {
+          "rotation": 0,
+          "confidence": 0.9834,
+          "enhanced": true
+        },
+        "warnings": [],
+        "alternatives": [],
+        "first": {
+          "chars": 375,
+          "predicted": 375,
+          "errors": 0,
+          "edits": {},
+          "examples": [],
+          "cer": 0.0
+        }
+      },
+      "no_enhancement": {
+        "chars": 375,
+        "predicted": 374,
+        "errors": 1,
+        "edits": {
+          "delete": 1
+        },
+        "examples": [
+          {
+            "op": "delete",
+            "reference": "订说明。1",
+            "hypothesis": "订说明。",
+            "position": 374
+          }
+        ],
+        "cer": 0.002667,
+        "seconds": 21.09,
+        "retry_seconds": 0.0,
+        "processing": {
+          "rotation": 0,
+          "confidence": 0.9834,
+          "enhanced": false
+        },
+        "warnings": [],
+        "alternatives": [],
+        "first": {
+          "chars": 375,
+          "predicted": 374,
+          "errors": 1,
+          "edits": {
+            "delete": 1
+          },
+          "examples": [
+            {
+              "op": "delete",
+              "reference": "订说明。1",
+              "hypothesis": "订说明。",
+              "position": 374
+            }
+          ],
+          "cer": 0.002667
+        }
+      }
+    },
+    {
+      "filename": "photo-dev-03.jpg",
+      "source_sha256": "be03caf3e72bae2f9636c9731fd9d8459a98305b75902a6a9eb79569934f9dbb",
+      "scale": 1.0,
+      "angle": 90,
+      "size": [
+        1769,
+        1250
+      ],
+      "full": {
+        "chars": 774,
+        "predicted": 772,
+        "errors": 2,
+        "edits": {
+          "delete": 2
+        },
+        "examples": [
+          {
+            "op": "delete",
+            "reference": "esample.T",
+            "hypothesis": "esamle.Th",
+            "position": 259
+          },
+          {
+            "op": "delete",
+            "reference": "esample.T",
+            "hypothesis": "esamle.Th",
+            "position": 444
+          }
+        ],
+        "cer": 0.002584,
+        "seconds": 25.948,
+        "retry_seconds": 4.563,
+        "processing": {
+          "rotation": 90,
+          "confidence": 0.9829,
+          "enhanced": true
+        },
+        "warnings": [],
+        "alternatives": [
+          {
+            "index": 4,
+            "first_text": "compared withthepreviouseriodThereviewgroupcollecteddataatthesame",
+            "confidence": 0.8791,
+            "chosen": " compared with the previous period. The review group collected data at the same",
+            "candidates": [
+              "compared withthepreviouseriodThereviewgroupcollecteddataatthesame",
+              "compared with the previous period.Thereview group collected data at the same",
+              "compared with the previous period. The review group collected data at the same",
+              " compared with the previous period. The review group collected data at the same"
+            ]
+          },
+          {
+            "index": 7,
+            "first_text": "In month 2,wecounted625 packets inthesamle.Thisisachangeof 72%",
+            "confidence": 0.8864,
+            "chosen": "In month 2,wecounted625 packets inthesamle.Thisisachangeof 72%",
+            "candidates": [
+              "In month 2,wecounted625 packets inthesamle.Thisisachangeof 72%",
+              "In month 2,wecounted 625packets in the sample.his is a change of 72%",
+              "In month 2,we counted 625 packets in the sample.This is a change of 72%",
+              " In month 2, we counted 625 packets in the sample. This is a change of 72%"
+            ]
+          },
+          {
+            "index": 13,
+            "first_text": "timeeach day.Asecondradingisrequired forunusual vals.",
+            "confidence": 0.8558,
+            "chosen": "time each day. A second reading is required for unusual values.",
+            "candidates": [
+              "timeeach day.Asecondradingisrequired forunusual vals.",
+              "time each day.Asecond reading isrequired forunusual values.",
+              "time each day.A second reading is required forunusual values.",
+              "time each day. A second reading is required for unusual values."
+            ]
+          },
+          {
+            "index": 16,
+            "first_text": "compared withthepreviouseriodThereviewgroupcollecteddataatthesame",
+            "confidence": 0.8794,
+            "chosen": " compared with the previous period. The review group collected data at the same",
+            "candidates": [
+              "compared withthepreviouseriodThereviewgroupcollecteddataatthesame",
+              "compared withthe previous periodThereview group collected dataatthesame",
+              "compared with the previous periodThereview group collected data at the same",
+              " compared with the previous period. The review group collected data at the same"
+            ]
+          }
+        ],
+        "first": {
+          "chars": 774,
+          "predicted": 765,
+          "errors": 9,
+          "edits": {
+            "delete": 9
+          },
+          "examples": [
+            {
+              "op": "delete",
+              "reference": "iousperio",
+              "hypothesis": "iouseriod",
+              "position": 113
+            },
+            {
+              "op": "delete",
+              "reference": "riod.Ther",
+              "hypothesis": "riodThere",
+              "position": 119
+            },
+            {
+              "op": "delete",
+              "reference": "esample.T",
+              "hypothesis": "esamle.Th",
+              "position": 259
+            },
+            {
+              "op": "delete",
+              "reference": "esample.T",
+              "hypothesis": "esamle.Th",
+              "position": 444
+            },
+            {
+              "op": "delete",
+              "reference": "ondreadin",
+              "hypothesis": "ondrading",
+              "position": 552
+            }
+          ],
+          "cer": 0.011628
+        }
+      },
+      "no_enhancement": {
+        "chars": 774,
+        "predicted": 760,
+        "errors": 14,
+        "edits": {
+          "delete": 14
+        },
+        "examples": [
+          {
+            "op": "delete",
+            "reference": "nth1,weco",
+            "hypothesis": "nth1wecou",
+            "position": 40
+          },
+          {
+            "op": "delete",
+            "reference": "alues.2.O",
+            "hypothesis": "alue.2.Ob",
+            "position": 207
+          },
+          {
+            "op": "delete",
+            "reference": "nth3,weco",
+            "hypothesis": "nth3wecou",
+            "position": 416
+          },
+          {
+            "op": "delete",
+            "reference": "mple.This",
+            "hypothesis": "mpleThisi",
+            "position": 447
+          },
+          {
+            "op": "delete",
+            "reference": "isisachan",
+            "hypothesis": "isischang",
+            "position": 454
+          }
+        ],
+        "cer": 0.018088,
+        "seconds": 21.314,
+        "retry_seconds": 2.05,
+        "processing": {
+          "rotation": 90,
+          "confidence": 0.9829,
+          "enhanced": false
+        },
+        "warnings": [],
+        "alternatives": [
+          {
+            "index": 9,
+            "first_text": "timeeach day.Asecondreadingisrequired forunusual values.",
+            "confidence": 0.8713,
+            "chosen": "timeeach day.Asecondreadingisrequired forunusual values.",
+            "candidates": [
+              "timeeach day.Asecondreadingisrequired forunusual values.",
+              "timeeachdandredingquiredfruuall",
+              "timeeachdandreinqureuall",
+              "time eachdayecnd reading isrequiredfrsualval."
+            ]
+          },
+          {
+            "index": 11,
+            "first_text": "Inmonth3wecounted711packetsinthesampleThisischangeof1%",
+            "confidence": 0.7952,
+            "chosen": "Inmonth3wecounted711packetsinthesampleThisischangeof1%",
+            "candidates": [
+              "Inmonth3wecounted711packetsinthesampleThisischangeof1%",
+              "Inmonthwcountd11packetsinthesamlehisschangef41%",
+              "Inmonthwecounted711 packets in the samleThisisachangeof41%",
+              "In month3, we counted 711 packets in the sample.This isa change of 41%"
+            ]
+          },
+          {
+            "index": 15,
+            "first_text": "Inmonth4wecounted681packetsinthesampleThisisachago%",
+            "confidence": 0.7889,
+            "chosen": "Inmonth4wecounted681packetsinthesampleThisisachago%",
+            "candidates": [
+              "Inmonth4wecounted681packetsinthesampleThisisachago%",
+              "Inmonth4wecounted681packetsinthesamplehisisachangef5",
+              "In month4,wecounted 681packets in the sampleThisisachangeof5%",
+              " In month 4, we counted 681 packets in the sample. This is a change of 52%"
+            ]
+          },
+          {
+            "index": 17,
+            "first_text": "timeeach day.Asecondreadingisrequiredforunusual values.",
+            "confidence": 0.8759,
+            "chosen": "time each day. Asecond reading is required forunusual values.",
+            "candidates": [
+              "timeeach day.Asecondreadingisrequiredforunusual values.",
+              "time each day. second reading isrequired forunusual alus.",
+              "time eachday.Asecond reading isrequired forunusual vales.",
+              "time each day. Asecond reading is required forunusual values."
+            ]
+          }
+        ],
+        "first": {
+          "chars": 774,
+          "predicted": 760,
+          "errors": 14,
+          "edits": {
+            "delete": 14
+          },
+          "examples": [
+            {
+              "op": "delete",
+              "reference": "nth1,weco",
+              "hypothesis": "nth1wecou",
+              "position": 40
+            },
+            {
+              "op": "delete",
+              "reference": "alues.2.O",
+              "hypothesis": "alue.2.Ob",
+              "position": 207
+            },
+            {
+              "op": "delete",
+              "reference": "nth3,weco",
+              "hypothesis": "nth3wecou",
+              "position": 416
+            },
+            {
+              "op": "delete",
+              "reference": "mple.This",
+              "hypothesis": "mpleThisi",
+              "position": 447
+            },
+            {
+              "op": "delete",
+              "reference": "isisachan",
+              "hypothesis": "isischang",
+              "position": 454
+            }
+          ],
+          "cer": 0.018088
+        }
+      },
+      "no_direction": {
+        "chars": 774,
+        "predicted": 653,
+        "errors": 495,
+        "edits": {
+          "insert": 55,
+          "replace": 264,
+          "delete": 176
+        },
+        "examples": [
+          {
+            "op": "insert",
+            "reference": "Study",
+            "hypothesis": "timee",
+            "position": 0
+          },
+          {
+            "op": "insert",
+            "reference": "Study",
+            "hypothesis": "timeea",
+            "position": 0
+          },
+          {
+            "op": "insert",
+            "reference": "Study",
+            "hypothesis": "timeeac",
+            "position": 0
+          },
+          {
+            "op": "insert",
+            "reference": "Study",
+            "hypothesis": "timeeach",
+            "position": 0
+          },
+          {
+            "op": "insert",
+            "reference": "Study",
+            "hypothesis": "timeeachd",
+            "position": 0
+          }
+        ],
+        "cer": 0.639535,
+        "seconds": 19.737,
+        "retry_seconds": 2.363,
+        "processing": {
+          "rotation": 0,
+          "confidence": 1.0,
+          "enhanced": true
+        },
+        "warnings": [],
+        "alternatives": [
+          {
+            "index": 0,
+            "first_text": "time eachday.Asecondreadingisrequiredforunusalvalues.",
+            "confidence": 0.881,
+            "chosen": "time eachday.Asecondreadingisrequiredforunusalvalues.",
+            "candidates": [
+              "time eachday.Asecondreadingisrequiredforunusalvalues."
+            ]
+          },
+          {
+            "index": 1,
+            "first_text": "comparedwthevouodThviewroultatthesame",
+            "confidence": 0.7503,
+            "chosen": "comparedwthevouodThviewroultatthesame",
+            "candidates": [
+              "comparedwthevouodThviewroultatthesame"
+            ]
+          },
+          {
+            "index": 5,
+            "first_text": "comparedwtheviouiodhevewroulltedatateame",
+            "confidence": 0.7455,
+            "chosen": "comparedwtheviouiodhevewroulltedatateame",
+            "candidates": [
+              "comparedwtheviouiodhevewroulltedatateame"
+            ]
+          },
+          {
+            "index": 10,
+            "first_text": "Inmonth2,weound25acktsiamle.Tiiangeof72%",
+            "confidence": 0.7545,
+            "chosen": "Inmonth2,weound25acktsiamle.Tiiangeof72%",
+            "candidates": [
+              "Inmonth2,weound25acktsiamle.Tiiangeof72%"
+            ]
+          },
+          {
+            "index": 13,
+            "first_text": "comparedwthvousodvewouolltdtttheame",
+            "confidence": 0.7411,
+            "chosen": "comparedwthvousodvewouolltdtttheame",
+            "candidates": [
+              "comparedwthvousodvewouolltdtttheame"
+            ]
+          },
+          {
+            "index": 14,
+            "first_text": "Inmonth1,weound184ackesheamplehiihangeof12%",
+            "confidence": 0.7636,
+            "chosen": "Inmonth1,weound184ackesheamplehiihangeof12%",
+            "candidates": [
+              "Inmonth1,weound184ackesheamplehiihangeof12%"
+            ]
+          }
+        ],
+        "first": {
+          "chars": 774,
+          "predicted": 653,
+          "errors": 495,
+          "edits": {
+            "insert": 55,
+            "replace": 264,
+            "delete": 176
+          },
+          "examples": [
+            {
+              "op": "insert",
+              "reference": "Study",
+              "hypothesis": "timee",
+              "position": 0
+            },
+            {
+              "op": "insert",
+              "reference": "Study",
+              "hypothesis": "timeea",
+              "position": 0
+            },
+            {
+              "op": "insert",
+              "reference": "Study",
+              "hypothesis": "timeeac",
+              "position": 0
+            },
+            {
+              "op": "insert",
+              "reference": "Study",
+              "hypothesis": "timeeach",
+              "position": 0
+            },
+            {
+              "op": "insert",
+              "reference": "Study",
+              "hypothesis": "timeeachd",
+              "position": 0
+            }
+          ],
+          "cer": 0.639535
+        }
+      }
+    },
+    {
+      "filename": "photo-dev-04.jpg",
+      "source_sha256": "a2864ce3d7d82f9f3ef2c8eca3bce1127d3bc118b049909820feda06b606ed79",
+      "scale": 1.0,
+      "angle": 180,
+      "size": [
+        1250,
+        1769
+      ],
+      "full": {
+        "chars": 358,
+        "predicted": 358,
+        "errors": 0,
+        "edits": {},
+        "examples": [],
+        "cer": 0.0,
+        "seconds": 23.219,
+        "retry_seconds": 0.0,
+        "processing": {
+          "rotation": 180,
+          "confidence": 0.9863,
+          "enhanced": true
+        },
+        "warnings": [],
+        "alternatives": [],
+        "first": {
+          "chars": 358,
+          "predicted": 358,
+          "errors": 0,
+          "edits": {},
+          "examples": [],
+          "cer": 0.0
+        }
+      },
+      "no_enhancement": {
+        "chars": 358,
+        "predicted": 357,
+        "errors": 1,
+        "edits": {
+          "delete": 1
+        },
+        "examples": [
+          {
+            "op": "delete",
+            "reference": "订说明。1",
+            "hypothesis": "订说明。",
+            "position": 357
+          }
+        ],
+        "cer": 0.002793,
+        "seconds": 14.313,
+        "retry_seconds": 0.0,
+        "processing": {
+          "rotation": 180,
+          "confidence": 0.9863,
+          "enhanced": false
+        },
+        "warnings": [],
+        "alternatives": [],
+        "first": {
+          "chars": 358,
+          "predicted": 357,
+          "errors": 1,
+          "edits": {
+            "delete": 1
+          },
+          "examples": [
+            {
+              "op": "delete",
+              "reference": "订说明。1",
+              "hypothesis": "订说明。",
+              "position": 357
+            }
+          ],
+          "cer": 0.002793
+        }
+      },
+      "no_direction": {
+        "chars": 358,
+        "predicted": 13,
+        "errors": 354,
+        "edits": {
+          "delete": 345,
+          "replace": 9
+        },
+        "examples": [
+          {
+            "op": "delete",
+            "reference": "资料汇编0",
+            "hypothesis": "1'「'2",
+            "position": 0
+          },
+          {
+            "op": "delete",
+            "reference": "资料汇编04",
+            "hypothesis": "1'「'2",
+            "position": 1
+          },
+          {
+            "op": "delete",
+            "reference": "资料汇编04-",
+            "hypothesis": "1'「'2",
+            "position": 2
+          },
+          {
+            "op": "delete",
+            "reference": "资料汇编04-0",
+            "hypothesis": "1'「'2",
+            "position": 3
+          },
+          {
+            "op": "delete",
+            "reference": "资料汇编04-01",
+            "hypothesis": "1'「'2",
+            "position": 4
+          }
+        ],
+        "cer": 0.988827,
+        "seconds": 22.065,
+        "retry_seconds": 2.909,
+        "processing": {
+          "rotation": 0,
+          "confidence": 1.0,
+          "enhanced": true
+        },
+        "warnings": [],
+        "alternatives": [
+          {
+            "index": 0,
+            "first_text": "1",
+            "confidence": 0.6489,
+            "chosen": "1",
+            "candidates": [
+              "1",
+              "L"
+            ]
+          },
+          {
+            "index": 1,
+            "first_text": "'",
+            "confidence": 0.176,
+            "chosen": "'",
+            "candidates": [
+              "'"
+            ]
+          },
+          {
+            "index": 2,
+            "first_text": "「",
+            "confidence": 0.1686,
+            "chosen": "「",
+            "candidates": [
+              "「",
+              "E"
+            ]
+          },
+          {
+            "index": 3,
+            "first_text": "'",
+            "confidence": 0.4535,
+            "chosen": "'",
+            "candidates": [
+              "'"
+            ]
+          },
+          {
+            "index": 4,
+            "first_text": "22",
+            "confidence": 0.4099,
+            "chosen": "22",
+            "candidates": [
+              "22"
+            ]
+          },
+          {
+            "index": 5,
+            "first_text": "'",
+            "confidence": 0.5911,
+            "chosen": "'",
+            "candidates": [
+              "'",
+              "f"
+            ]
+          },
+          {
+            "index": 6,
+            "first_text": "鼎自",
+            "confidence": 0.2868,
+            "chosen": "鼎自",
+            "candidates": [
+              "鼎自"
+            ]
+          },
+          {
+            "index": 7,
+            "first_text": "中店",
+            "confidence": 0.0825,
+            "chosen": "中店",
+            "candidates": [
+              "中店"
+            ]
+          },
+          {
+            "index": 8,
+            "first_text": "10",
+            "confidence": 0.0753,
+            "chosen": "10",
+            "candidates": [
+              "10",
+              "0-0"
+            ]
+          }
+        ],
+        "first": {
+          "chars": 358,
+          "predicted": 13,
+          "errors": 354,
+          "edits": {
+            "delete": 345,
+            "replace": 9
+          },
+          "examples": [
+            {
+              "op": "delete",
+              "reference": "资料汇编0",
+              "hypothesis": "1'「'2",
+              "position": 0
+            },
+            {
+              "op": "delete",
+              "reference": "资料汇编04",
+              "hypothesis": "1'「'2",
+              "position": 1
+            },
+            {
+              "op": "delete",
+              "reference": "资料汇编04-",
+              "hypothesis": "1'「'2",
+              "position": 2
+            },
+            {
+              "op": "delete",
+              "reference": "资料汇编04-0",
+              "hypothesis": "1'「'2",
+              "position": 3
+            },
+            {
+              "op": "delete",
+              "reference": "资料汇编04-01",
+              "hypothesis": "1'「'2",
+              "position": 4
+            }
+          ],
+          "cer": 0.988827
+        }
+      }
+    },
+    {
+      "filename": "photo-dev-05.jpg",
+      "source_sha256": "2cf44f8cb11e4a2a8fc0a2334861f70bb702b48eb135233193a5e9791ceb01b6",
+      "scale": 1.0,
+      "angle": 270,
+      "size": [
+        1769,
+        1250
+      ],
+      "full": {
+        "chars": 376,
+        "predicted": 376,
+        "errors": 1,
+        "edits": {
+          "replace": 1
+        },
+        "examples": [
+          {
+            "op": "replace",
+            "reference": "订说明。Repor",
+            "hypothesis": "订说明。repor",
+            "position": 188
+          }
+        ],
+        "cer": 0.00266,
+        "seconds": 15.34,
+        "retry_seconds": 0.0,
+        "processing": {
+          "rotation": 270,
+          "confidence": 0.9796,
+          "enhanced": true
+        },
+        "warnings": [],
+        "alternatives": [],
+        "first": {
+          "chars": 376,
+          "predicted": 376,
+          "errors": 1,
+          "edits": {
+            "replace": 1
+          },
+          "examples": [
+            {
+              "op": "replace",
+              "reference": "订说明。Repor",
+              "hypothesis": "订说明。repor",
+              "position": 188
+            }
+          ],
+          "cer": 0.00266
+        }
+      },
+      "no_enhancement": {
+        "chars": 376,
+        "predicted": 375,
+        "errors": 1,
+        "edits": {
+          "delete": 1
+        },
+        "examples": [
+          {
+            "op": "delete",
+            "reference": "订说明。1",
+            "hypothesis": "订说明。",
+            "position": 375
+          }
+        ],
+        "cer": 0.00266,
+        "seconds": 16.493,
+        "retry_seconds": 0.0,
+        "processing": {
+          "rotation": 270,
+          "confidence": 0.9796,
+          "enhanced": false
+        },
+        "warnings": [],
+        "alternatives": [],
+        "first": {
+          "chars": 376,
+          "predicted": 375,
+          "errors": 1,
+          "edits": {
+            "delete": 1
+          },
+          "examples": [
+            {
+              "op": "delete",
+              "reference": "订说明。1",
+              "hypothesis": "订说明。",
+              "position": 375
+            }
+          ],
+          "cer": 0.00266
+        }
+      },
+      "no_direction": {
+        "chars": 376,
+        "predicted": 10,
+        "errors": 370,
+        "edits": {
+          "replace": 4,
+          "delete": 366
+        },
+        "examples": [
+          {
+            "op": "replace",
+            "reference": "资料汇编0",
+            "hypothesis": "请1o-2",
+            "position": 0
+          },
+          {
+            "op": "replace",
+            "reference": "资料汇编05",
+            "hypothesis": "请1o-20",
+            "position": 1
+          },
+          {
+            "op": "replace",
+            "reference": "资料汇编05-",
+            "hypothesis": "请1o-200",
+            "position": 2
+          },
+          {
+            "op": "delete",
+            "reference": "资料汇编05-0",
+            "hypothesis": "请1o-2002",
+            "position": 3
+          },
+          {
+            "op": "delete",
+            "reference": "资料汇编05-01",
+            "hypothesis": "请1o-2002",
+            "position": 4
+          }
+        ],
+        "cer": 0.984043,
+        "seconds": 15.636,
+        "retry_seconds": 1.989,
+        "processing": {
+          "rotation": 0,
+          "confidence": 1.0,
+          "enhanced": true
+        },
+        "warnings": [],
+        "alternatives": [
+          {
+            "index": 0,
+            "first_text": "请",
+            "confidence": 0.2653,
+            "chosen": "请",
+            "candidates": [
+              "请"
+            ]
+          },
+          {
+            "index": 1,
+            "first_text": " 1o-20",
+            "confidence": 0.2655,
+            "chosen": " 1o-20",
+            "candidates": [
+              " 1o-20"
+            ]
+          },
+          {
+            "index": 2,
+            "first_text": "0",
+            "confidence": 0.1461,
+            "chosen": "0",
+            "candidates": [
+              "0"
+            ]
+          },
+          {
+            "index": 3,
+            "first_text": "2",
+            "confidence": 0.359,
+            "chosen": "2",
+            "candidates": [
+              "2"
+            ]
+          },
+          {
+            "index": 4,
+            "first_text": "13",
+            "confidence": 0.1849,
+            "chosen": "13",
+            "candidates": [
+              "13"
+            ]
+          }
+        ],
+        "first": {
+          "chars": 376,
+          "predicted": 10,
+          "errors": 370,
+          "edits": {
+            "replace": 4,
+            "delete": 366
+          },
+          "examples": [
+            {
+              "op": "replace",
+              "reference": "资料汇编0",
+              "hypothesis": "请1o-2",
+              "position": 0
+            },
+            {
+              "op": "replace",
+              "reference": "资料汇编05",
+              "hypothesis": "请1o-20",
+              "position": 1
+            },
+            {
+              "op": "replace",
+              "reference": "资料汇编05-",
+              "hypothesis": "请1o-200",
+              "position": 2
+            },
+            {
+              "op": "delete",
+              "reference": "资料汇编05-0",
+              "hypothesis": "请1o-2002",
+              "position": 3
+            },
+            {
+              "op": "delete",
+              "reference": "资料汇编05-01",
+              "hypothesis": "请1o-2002",
+              "position": 4
+            }
+          ],
+          "cer": 0.984043
+        }
+      }
+    },
+    {
+      "filename": "photo-dev-01.jpg",
+      "source_sha256": "b5eb3c3aa98a46a310d71ae39a4f383ee1a9b020493de2871a17ead7a3926574",
+      "scale": 0.46,
+      "angle": 0,
+      "size": [
+        575,
+        814
+      ],
+      "full": {
+        "chars": 358,
+        "predicted": 354,
+        "errors": 8,
+        "edits": {
+          "delete": 4,
+          "replace": 4
+        },
+        "examples": [
+          {
+            "op": "delete",
+            "reference": "修订说明。2.抽样",
+            "hypothesis": "修订说明2.抽样记",
+            "position": 101
+          },
+          {
+            "op": "replace",
+            "reference": "长56%。记录员每",
+            "hypothesis": "长56%.记录员每",
+            "position": 134
+          },
+          {
+            "op": "replace",
+            "reference": "样本复核。若记录存",
+            "hypothesis": "样本复核,若记录存",
+            "position": 160
+          },
+          {
+            "op": "delete",
+            "reference": "修订说明。3.结果",
+            "hypothesis": "修订说明3.结果分",
+            "position": 186
+          },
+          {
+            "op": "replace",
+            "reference": "样本复核。若记录存",
+            "hypothesis": "样本复核,若记录存",
+            "position": 245
+          }
+        ],
+        "cer": 0.022346,
+        "seconds": 15.285,
+        "retry_seconds": 0.0,
+        "processing": {
+          "rotation": 0,
+          "confidence": 0.9847,
+          "enhanced": true
+        },
+        "warnings": [],
+        "alternatives": [],
+        "first": {
+          "chars": 358,
+          "predicted": 354,
+          "errors": 8,
+          "edits": {
+            "delete": 4,
+            "replace": 4
+          },
+          "examples": [
+            {
+              "op": "delete",
+              "reference": "修订说明。2.抽样",
+              "hypothesis": "修订说明2.抽样记",
+              "position": 101
+            },
+            {
+              "op": "replace",
+              "reference": "长56%。记录员每",
+              "hypothesis": "长56%.记录员每",
+              "position": 134
+            },
+            {
+              "op": "replace",
+              "reference": "样本复核。若记录存",
+              "hypothesis": "样本复核,若记录存",
+              "position": 160
+            },
+            {
+              "op": "delete",
+              "reference": "修订说明。3.结果",
+              "hypothesis": "修订说明3.结果分",
+              "position": 186
+            },
+            {
+              "op": "replace",
+              "reference": "样本复核。若记录存",
+              "hypothesis": "样本复核,若记录存",
+              "position": 245
+            }
+          ],
+          "cer": 0.022346
+        }
+      }
+    },
+    {
+      "filename": "photo-dev-03.jpg",
+      "source_sha256": "be03caf3e72bae2f9636c9731fd9d8459a98305b75902a6a9eb79569934f9dbb",
+      "scale": 0.46,
+      "angle": 90,
+      "size": [
+        814,
+        575
+      ],
+      "full": {
+        "chars": 774,
+        "predicted": 773,
+        "errors": 1,
+        "edits": {
+          "delete": 1
+        },
+        "examples": [
+          {
+            "op": "delete",
+            "reference": "ues.1",
+            "hypothesis": "ues.",
+            "position": 773
+          }
+        ],
+        "cer": 0.001292,
+        "seconds": 23.459,
+        "retry_seconds": 0.0,
+        "processing": {
+          "rotation": 90,
+          "confidence": 0.9829,
+          "enhanced": true
+        },
+        "warnings": [],
+        "alternatives": [],
+        "first": {
+          "chars": 774,
+          "predicted": 773,
+          "errors": 1,
+          "edits": {
+            "delete": 1
+          },
+          "examples": [
+            {
+              "op": "delete",
+              "reference": "ues.1",
+              "hypothesis": "ues.",
+              "position": 773
+            }
+          ],
+          "cer": 0.001292
+        }
+      }
+    },
+    {
+      "filename": "photo-dev-05.jpg",
+      "source_sha256": "2cf44f8cb11e4a2a8fc0a2334861f70bb702b48eb135233193a5e9791ceb01b6",
+      "scale": 0.46,
+      "angle": 270,
+      "size": [
+        814,
+        575
+      ],
+      "full": {
+        "chars": 376,
+        "predicted": 373,
+        "errors": 8,
+        "edits": {
+          "replace": 5,
+          "delete": 3
+        },
+        "examples": [
+          {
+            "op": "replace",
+            "reference": "长32%。记录员每",
+            "hypothesis": "长32%,记录员每",
+            "position": 50
+          },
+          {
+            "op": "replace",
+            "reference": "样本复核。若记录存",
+            "hypothesis": "样本复核,若记录存",
+            "position": 76
+          },
+          {
+            "op": "delete",
+            "reference": "修订说明。2.抽样",
+            "hypothesis": "修订说明2.抽样记",
+            "position": 102
+          },
+          {
+            "op": "replace",
+            "reference": "样本复核。若记录存",
+            "hypothesis": "样本复核,若记录存",
+            "position": 161
+          },
+          {
+            "op": "replace",
+            "reference": "样本复核。若记录存",
+            "hypothesis": "样本复核,若记录存",
+            "position": 263
+          }
+        ],
+        "cer": 0.021277,
+        "seconds": 14.955,
+        "retry_seconds": 0.354,
+        "processing": {
+          "rotation": 270,
+          "confidence": 0.9794,
+          "enhanced": true
+        },
+        "warnings": [],
+        "alternatives": [
+          {
+            "index": 15,
+            "first_text": "1",
+            "confidence": 0.3595,
+            "chosen": "1",
+            "candidates": [
+              "1"
+            ]
+          }
+        ],
+        "first": {
+          "chars": 376,
+          "predicted": 373,
+          "errors": 8,
+          "edits": {
+            "replace": 5,
+            "delete": 3
+          },
+          "examples": [
+            {
+              "op": "replace",
+              "reference": "长32%。记录员每",
+              "hypothesis": "长32%,记录员每",
+              "position": 50
+            },
+            {
+              "op": "replace",
+              "reference": "样本复核。若记录存",
+              "hypothesis": "样本复核,若记录存",
+              "position": 76
+            },
+            {
+              "op": "delete",
+              "reference": "修订说明。2.抽样",
+              "hypothesis": "修订说明2.抽样记",
+              "position": 102
+            },
+            {
+              "op": "replace",
+              "reference": "样本复核。若记录存",
+              "hypothesis": "样本复核,若记录存",
+              "position": 161
+            },
+            {
+              "op": "replace",
+              "reference": "样本复核。若记录存",
+              "hypothesis": "样本复核,若记录存",
+              "position": 263
+            }
+          ],
+          "cer": 0.021277
+        }
+      }
+    }
+  ],
+  "summary": {
+    "方向纠正，旋转图": {
+      "n": 3,
+      "characters": 1508,
+      "before": 1219,
+      "after": 3,
+      "before_cer": 0.8083554376657824,
+      "after_cer": 0.001989389920424403,
+      "delta_points": -80.63660477453581
+    },
+    "透视、倾斜和阴影增强，原尺寸": {
+      "n": 5,
+      "characters": 2241,
+      "before": 18,
+      "after": 3,
+      "before_cer": 0.008032128514056224,
+      "after_cer": 0.0013386880856760374,
+      "delta_points": -0.6693440428380187
+    },
+    "二次识别，原尺寸": {
+      "n": 5,
+      "characters": 2241,
+      "before": 10,
+      "after": 3,
+      "before_cer": 0.004462293618920125,
+      "after_cer": 0.0013386880856760374,
+      "delta_points": -0.31236055332440876
+    },
+    "二次识别，缩小图": {
+      "n": 3,
+      "characters": 1508,
+      "before": 17,
+      "after": 17,
+      "before_cer": 0.011273209549071617,
+      "after_cer": 0.011273209549071617,
+      "delta_points": 0.0
+    },
+    "retry_counts": {
+      "retried": 5,
+      "multiple": 4,
+      "changed": 3
+    }
+  }
+}

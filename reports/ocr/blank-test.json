@@ -1,0 +1,36 @@
+{
+  "revision": "5bb509e194c5c2e76ec9d581d4baae9d9427a7236518161e0453a780b71b62f9",
+  "engine": "default",
+  "ablation": null,
+  "records": [
+    {
+      "path": "blank-test-02.pdf",
+      "kind": "blank",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 0,
+          "hyp": 0,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.0,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 0,
+        "hyp": 0,
+        "errors": 0,
+        "changes": []
+      },
+      "sections": 1,
+      "seconds": 0.99,
+      "peak_rss_mib": 1747.2
+    }
+  ]
+}

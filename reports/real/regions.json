@@ -1,0 +1,72 @@
+[
+  {
+    "name": "63_2%20copy.png",
+    "label": "折页乐谱",
+    "regions": [
+      [[440, 115, 915, 236], "Kimi no Shiranai Monogatari Bakemonogatari ED"],
+      [[871, 237, 1180, 293], "Arranged by Animenz Original Composer: Supercell / Ryo"]
+    ]
+  },
+  {
+    "name": "208_in.png",
+    "label": "大面积阴影",
+    "regions": [
+      [[370, 315, 1050, 467], "PHYSICS An update to a classic experiment establishes new quantum-mechanical truths and paves the way toward a novel strategy for quantum computing"],
+      [[445, 470, 1000, 850], "THE TRIPLE-SLIT EXPERIMENT"]
+    ]
+  },
+  {
+    "name": "for_end2end.png",
+    "label": "弯曲图文页",
+    "regions": [
+      [[270, 270, 730, 430], "THE CRUX THAT WORD YOU HEARD"],
+      [[300, 435, 669, 524], "Penitentes"],
+      [[300, 525, 669, 569], "If you speak Spanish, this word’s religious meaning is clear: penitent, or repentant. In scientific circles, though,"]
+    ]
+  },
+  {
+    "name": "42_2%20copy.png",
+    "label": "斜拍装饰标题",
+    "regions": [
+      [[340, 240, 1190, 351], "THE REBOOT PROBLEM"],
+      [[390, 351, 677, 399], "BY JEREMY WOLFE"],
+      [[395, 400, 1190, 464], "As with all art and media, television has a great capacity to vary widely in its quality."]
+    ]
+  },
+  {
+    "name": "27_2%20copy.png",
+    "label": "浅色折痕",
+    "regions": [
+      [[148, 140, 1220, 325], "The BUSINESS IMPACT"],
+      [[919, 325, 1211, 418], "of GIS"],
+      [[146, 326, 621, 431], "Case studies from Utah"],
+      [[146, 433, 860, 530], "By Wade Kloos, GIS Director, Utah Department of Natural Resources"]
+    ]
+  },
+  {
+    "name": "for_appearance.png",
+    "label": "竖折杂志",
+    "regions": [
+      [[51, 205, 697, 318], "ESSAY I’ll never bake pies, and other life lessons from a renovation"],
+      [[51, 318, 496, 381], "By Susanna Schrobsdorff"],
+      [[155, 404, 733, 450], "I USED TO THINK THAT TO REALLY KNOW MYSELF AS A"]
+    ]
+  },
+  {
+    "name": "189_origin.png",
+    "label": "双栏论文小字",
+    "regions": [
+      [[271, 457, 393, 495], "2. Related Work"],
+      [[579, 324, 997, 403], "error, the user is required to place more seeds. Polygon-RNN [7, 2] adopted a similar idea of sequentially tracing a boundary, by exploiting a CNN-RNN architecture."]
+    ]
+  },
+  {
+    "name": "151_in.png",
+    "label": "户外折页报告",
+    "regions": [
+      [[281, 276, 604, 354], "The Economist February 22nd 2020"],
+      [[841, 224, 1162, 353], "Special report The data economy 7"],
+      [[812, 368, 1118, 424], "such as lorries packed with digital storage which can hold up to 100 petabytes to ferry"]
+    ]
+  }
+]

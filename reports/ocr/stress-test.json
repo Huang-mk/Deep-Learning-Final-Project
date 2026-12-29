@@ -1,0 +1,455 @@
+{
+  "revision": "966ae974bdac9d7fa66534d3900bf0b537f3010a49cbc57688d19f39b5373dfd",
+  "engine": "default",
+  "ablation": null,
+  "records": [
+    {
+      "path": "stress-test-01.pdf",
+      "kind": "stress",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 360,
+          "hyp": 360,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.05,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 360,
+          "hyp": 360,
+          "errors": 0,
+          "changes": [],
+          "seconds": 25.42,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9855,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 140,
+          "hyp": 140,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.05,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 360,
+          "hyp": 360,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.59,
+          "warnings": [
+            "此区域未找到可编辑文字，已保留原图。"
+          ],
+          "stages": [
+            {
+              "rotation": 270,
+              "confidence": 0.9671,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 530,
+          "hyp": 530,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.06,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 360,
+          "hyp": 360,
+          "errors": 0,
+          "changes": [],
+          "seconds": 13.37,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 270,
+              "confidence": 0.9852,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 270,
+          "candidates": 0
+        },
+        {
+          "ref": 361,
+          "hyp": 361,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.04,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 362,
+          "hyp": 362,
+          "errors": 0,
+          "changes": [],
+          "seconds": 14.55,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9856,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 140,
+          "hyp": 140,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.02,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 364,
+          "hyp": 364,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.38,
+          "warnings": [
+            "此区域未找到可编辑文字，已保留原图。"
+          ],
+          "stages": [
+            {
+              "rotation": 270,
+              "confidence": 0.9807,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 534,
+          "hyp": 534,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.05,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 362,
+          "hyp": 362,
+          "errors": 0,
+          "changes": [],
+          "seconds": 12.13,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 270,
+              "confidence": 0.9859,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 270,
+          "candidates": 0
+        },
+        {
+          "ref": 361,
+          "hyp": 361,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.03,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 361,
+          "hyp": 361,
+          "errors": 0,
+          "changes": [],
+          "seconds": 33.26,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9856,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 141,
+          "hyp": 141,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.03,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 361,
+          "hyp": 361,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.39,
+          "warnings": [
+            "此区域未找到可编辑文字，已保留原图。"
+          ],
+          "stages": [
+            {
+              "rotation": 270,
+              "confidence": 0.9759,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 531,
+          "hyp": 531,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.07,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 361,
+          "hyp": 361,
+          "errors": 0,
+          "changes": [],
+          "seconds": 26.05,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 270,
+              "confidence": 0.9853,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 270,
+          "candidates": 0
+        },
+        {
+          "ref": 362,
+          "hyp": 362,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.03,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 363,
+          "hyp": 363,
+          "errors": 0,
+          "changes": [],
+          "seconds": 14.07,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9856,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 141,
+          "hyp": 141,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.02,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 364,
+          "hyp": 364,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.26,
+          "warnings": [
+            "此区域未找到可编辑文字，已保留原图。"
+          ],
+          "stages": [
+            {
+              "rotation": 270,
+              "confidence": 0.9756,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 534,
+          "hyp": 534,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.04,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 362,
+          "hyp": 362,
+          "errors": 0,
+          "changes": [],
+          "seconds": 13.2,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 270,
+              "confidence": 0.9859,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 270,
+          "candidates": 0
+        },
+        {
+          "ref": 361,
+          "hyp": 361,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.04,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 361,
+          "hyp": 361,
+          "errors": 0,
+          "changes": [],
+          "seconds": 10.92,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9857,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 143,
+          "hyp": 143,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.02,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 361,
+          "hyp": 361,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.27,
+          "warnings": [
+            "此区域未找到可编辑文字，已保留原图。"
+          ],
+          "stages": [
+            {
+              "rotation": 270,
+              "confidence": 0.9821,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 531,
+          "hyp": 531,
+          "errors": 0,
+          "changes": [],
+          "seconds": 0.06,
+          "warnings": [],
+          "stages": [],
+          "correct_angle": null,
+          "candidates": 0
+        },
+        {
+          "ref": 361,
+          "hyp": 361,
+          "errors": 0,
+          "changes": [],
+          "seconds": 9.25,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 270,
+              "confidence": 0.9853,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 270,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 10593,
+        "hyp": 10593,
+        "errors": 0,
+        "changes": []
+      },
+      "sections": 30,
+      "seconds": 177.72,
+      "peak_rss_mib": 2276.3
+    }
+  ]
+}

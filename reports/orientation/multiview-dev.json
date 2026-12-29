@@ -1,0 +1,130 @@
+{
+  "onnx_sha256": "a08431af9e34804f1c10547c3fe44ea2278965a46c4dd7e886caa29974c50bdb",
+  "n_originals": 5,
+  "n_views": 20,
+  "classes_clockwise": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "confusion": [
+    [
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      5
+    ]
+  ],
+  "accuracy": 1.0,
+  "threshold": 0.65,
+  "below_threshold": 4,
+  "keep_input_if_uncertain": 0.85,
+  "latency_median_ms": 37.399,
+  "latency_p95_ms": 80.421,
+  "examples": [
+    {
+      "sha256": "499ab2df97c00a6c26d79165baa452680ed3dea98a51f04447b7232848207c81",
+      "source_angle": 0,
+      "source": "https://raw.githubusercontent.com/fh2019ustc/DocTr/main/distorted/25.jpg",
+      "angles": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "confidence": [
+        0.84374,
+        0.84374,
+        0.84373,
+        0.84374
+      ]
+    },
+    {
+      "sha256": "350ea0448f654d368c01d4c1cb87727b65bf45be73e3d0c7245a3070b384a974",
+      "source_angle": 0,
+      "source": "https://raw.githubusercontent.com/fh2019ustc/DocTr/main/distorted/48_2%20copy.png",
+      "angles": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "confidence": [
+        0.66952,
+        0.66953,
+        0.66955,
+        0.66952
+      ]
+    },
+    {
+      "sha256": "5c5ea25296afc07073f0733b3a939108606d7bbfc2179c9b2a8f06a7e6666874",
+      "source_angle": 0,
+      "source": "https://raw.githubusercontent.com/fh2019ustc/DocTr/main/distorted/51_1%20copy.png",
+      "angles": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "confidence": [
+        0.9083,
+        0.9083,
+        0.9083,
+        0.90828
+      ]
+    },
+    {
+      "sha256": "782cc71a2730020ea8da815de3e40a964b7f150c183d1f8c01dd211de9dcbcc4",
+      "source_angle": 0,
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/imgs/demo_image/doc_test.jpg",
+      "angles": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "confidence": [
+        0.88761,
+        0.88761,
+        0.8876,
+        0.8876
+      ]
+    },
+    {
+      "sha256": "c5a77e031470e13878ff4f28a06ca843fd455d95c20b1b49b486681e346209ed",
+      "source_angle": 180,
+      "source": "https://paddle-model-ecology.bj.bcebos.com/paddlex/imgs/demo_image/img_rot180_demo.jpg",
+      "angles": [
+        0,
+        90,
+        180,
+        270
+      ],
+      "confidence": [
+        0.44821,
+        0.44826,
+        0.44817,
+        0.44815
+      ]
+    }
+  ]
+}

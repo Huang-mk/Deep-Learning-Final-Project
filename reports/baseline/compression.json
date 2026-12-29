@@ -1,0 +1,1120 @@
+[
+  {
+    "source": "scan-test-05.pdf",
+    "kind": "scan",
+    "input": 686857,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.17904,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 563885
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.52193,
+        "pages": 3,
+        "identical": 0,
+        "ocr_chars": 1125,
+        "ocr_baseline_errors": 2,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 328365
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.62026,
+        "pages": 3,
+        "identical": 0,
+        "ocr_chars": 1125,
+        "ocr_baseline_errors": 2,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 260830
+      }
+    },
+    "seconds": 31.71,
+    "peak_mb": 599.5
+  },
+  {
+    "source": "scan-test-06.pdf",
+    "kind": "scan",
+    "input": 681949,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.17685,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 561343
+      },
+      "balanced": {
+        "applied": "lossless",
+        "saved": 0.17685,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 1080,
+        "ocr_baseline_errors": 2,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "检测到页面清晰度或内容变化，已降低压缩强度。"
+        ],
+        "bytes": 561343
+      },
+      "strong": {
+        "applied": "lossless",
+        "saved": 0.17685,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 1080,
+        "ocr_baseline_errors": 2,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "检测到页面清晰度或内容变化，已降低压缩强度。",
+          "检测到页面清晰度或内容变化，已降低压缩强度。"
+        ],
+        "bytes": 561343
+      }
+    },
+    "seconds": 33.4,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "scan-test-07.pdf",
+    "kind": "scan",
+    "input": 692749,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.17735,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 569891
+      },
+      "balanced": {
+        "applied": "lossless",
+        "saved": 0.17735,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 1125,
+        "ocr_baseline_errors": 2,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "检测到页面清晰度或内容变化，已降低压缩强度。"
+        ],
+        "bytes": 569891
+      },
+      "strong": {
+        "applied": "lossless",
+        "saved": 0.17735,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 1125,
+        "ocr_baseline_errors": 2,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "检测到页面清晰度或内容变化，已降低压缩强度。",
+          "检测到页面清晰度或内容变化，已降低压缩强度。"
+        ],
+        "bytes": 569891
+      }
+    },
+    "seconds": 36.27,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "scan-test-08.pdf",
+    "kind": "scan",
+    "input": 563168,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.16534,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 470053
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.51387,
+        "pages": 3,
+        "identical": 0,
+        "ocr_chars": 2331,
+        "ocr_baseline_errors": 8,
+        "ocr_error_delta": -2,
+        "warnings": [],
+        "bytes": 273775
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.606,
+        "pages": 3,
+        "identical": 0,
+        "ocr_chars": 2331,
+        "ocr_baseline_errors": 8,
+        "ocr_error_delta": -2,
+        "warnings": [],
+        "bytes": 221889
+      }
+    },
+    "seconds": 45.37,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "native-test-06.pdf",
+    "kind": "native",
+    "input": 68373,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.06833,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 63701
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.06833,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 63701
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.06833,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 63701
+      }
+    },
+    "seconds": 0.74,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "native-test-07.pdf",
+    "kind": "native",
+    "input": 69021,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.06694,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 64401
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.06694,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 64401
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.06694,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 64401
+      }
+    },
+    "seconds": 0.79,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "native-test-08.pdf",
+    "kind": "native",
+    "input": 48199,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.09693,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 43527
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.09693,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 43527
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.09693,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 43527
+      }
+    },
+    "seconds": 0.89,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "native-test-09.pdf",
+    "kind": "native",
+    "input": 68333,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.06922,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 63603
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.06922,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 63603
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.06922,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 63603
+      }
+    },
+    "seconds": 0.77,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "native-test-10.pdf",
+    "kind": "native",
+    "input": 68495,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.06949,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 63735
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.06949,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 63735
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.06949,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 63735
+      }
+    },
+    "seconds": 0.79,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "mixed-test-04.pdf",
+    "kind": "mixed",
+    "input": 855037,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.18348,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 698157
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.56466,
+        "pages": 4,
+        "identical": 0,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 372232
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.64834,
+        "pages": 4,
+        "identical": 0,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 300683
+      }
+    },
+    "seconds": 62.32,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "mixed-test-05.pdf",
+    "kind": "mixed",
+    "input": 880199,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.18452,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 717781
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.56977,
+        "pages": 4,
+        "identical": 0,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 378692
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.65088,
+        "pages": 4,
+        "identical": 0,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 307292
+      }
+    },
+    "seconds": 53.01,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "mixed-test-06.pdf",
+    "kind": "mixed",
+    "input": 865884,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.18355,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 706950
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.56603,
+        "pages": 4,
+        "identical": 0,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 375767
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.64801,
+        "pages": 4,
+        "identical": 0,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 304786
+      }
+    },
+    "seconds": 51.25,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "table-test-05.pdf",
+    "kind": "table",
+    "input": 75490,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.06606,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 70503
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.06606,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 70503
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.06606,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 70503
+      }
+    },
+    "seconds": 0.87,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "table-test-06.pdf",
+    "kind": "table",
+    "input": 76265,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.06526,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 71288
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.06526,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 71288
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.06526,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 71288
+      }
+    },
+    "seconds": 1.02,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "table-test-07.pdf",
+    "kind": "table",
+    "input": 76556,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.06508,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 71574
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.06508,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 71574
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.06508,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 71574
+      }
+    },
+    "seconds": 0.84,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "table-test-08.pdf",
+    "kind": "table",
+    "input": 60317,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.0853,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 55172
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.0853,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 55172
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.0853,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 55172
+      }
+    },
+    "seconds": 0.82,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "column-test-04.pdf",
+    "kind": "column",
+    "input": 62109,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.06109,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 58315
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.06109,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 58315
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.06109,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 58315
+      }
+    },
+    "seconds": 0.81,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "column-test-05.pdf",
+    "kind": "column",
+    "input": 62090,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.06165,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 58262
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.06165,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 58262
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.06165,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 58262
+      }
+    },
+    "seconds": 0.91,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "column-test-06.pdf",
+    "kind": "column",
+    "input": 62218,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.06104,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 58420
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.06104,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 58420
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.06104,
+        "pages": 4,
+        "identical": 4,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3、4 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 58420
+      }
+    },
+    "seconds": 0.88,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "hidden-test-03.pdf",
+    "kind": "hidden",
+    "input": 552123,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.1752,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 455392
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.56173,
+        "pages": 3,
+        "identical": 0,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 241981
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.62915,
+        "pages": 3,
+        "identical": 0,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 204755
+      }
+    },
+    "seconds": 4.69,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "hidden-test-04.pdf",
+    "kind": "hidden",
+    "input": 731797,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.17657,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 602584
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.55249,
+        "pages": 3,
+        "identical": 0,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 327483
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.63243,
+        "pages": 3,
+        "identical": 0,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 268983
+      }
+    },
+    "seconds": 3.94,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "compressed-test-04.pdf",
+    "kind": "compressed",
+    "input": 397015,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.00272,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 395936
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.00272,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 395936
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.18085,
+        "pages": 3,
+        "identical": 0,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 325215
+      }
+    },
+    "seconds": 18.14,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "compressed-test-05.pdf",
+    "kind": "compressed",
+    "input": 402638,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.00269,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 401556
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.00269,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 401556
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.17856,
+        "pages": 3,
+        "identical": 0,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 330743
+      }
+    },
+    "seconds": 15.17,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "compressed-test-06.pdf",
+    "kind": "compressed",
+    "input": 403346,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.00268,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 402265
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.00268,
+        "pages": 3,
+        "identical": 3,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1、2、3 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 402265
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.17869,
+        "pages": 3,
+        "identical": 0,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 331274
+      }
+    },
+    "seconds": 16.13,
+    "peak_mb": 616.6
+  },
+  {
+    "source": "blank-test-02.pdf",
+    "kind": "blank",
+    "input": 1298,
+    "results": {
+      "lossless": {
+        "applied": "lossless",
+        "saved": 0.29276,
+        "pages": 1,
+        "identical": 1,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [],
+        "bytes": 918
+      },
+      "balanced": {
+        "applied": "balanced",
+        "saved": 0.29276,
+        "pages": 1,
+        "identical": 1,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 918
+      },
+      "strong": {
+        "applied": "strong",
+        "saved": 0.29276,
+        "pages": 1,
+        "identical": 1,
+        "ocr_chars": 0,
+        "ocr_baseline_errors": 0,
+        "ocr_error_delta": 0,
+        "warnings": [
+          "第 1 页仅作结构优化，已保留原始图像。"
+        ],
+        "bytes": 918
+      }
+    },
+    "seconds": 0.13,
+    "peak_mb": 616.6
+  }
+]

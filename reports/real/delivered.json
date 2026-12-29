@@ -1,0 +1,867 @@
+{
+  "totals": {
+    "reference": 964,
+    "errors": 5,
+    "accuracy": 0.994813,
+    "regions": 22,
+    "exact": 18,
+    "missing": 0
+  },
+  "labels_sha256": "dee1055a8bd507b471cd58de74efac06c03ee255f19e8611cdd18d4e8d8ead09",
+  "versions": {
+    "engine.py": "43cb63c7c8aea25b7dd59b8aff5a1351221e402b09fce3a0cfc24efe4b01ca4f",
+    "word.py": "8b392ec595fded3715bc31cae4681d52110ae7a94d214fbe2756d7cc87f4e669",
+    "preview.py": "b2df7d4b116300f50d52d8c3059ac772a0569b0b13250320fd8ce45944cf3f62",
+    "app.py": "078d061630aa67ab481130d76b98c13ae222d06d2429df0e7b18f1fef6489bae",
+    "vision.py": "79ec0a2bc8c6c3df7998999c98e1aa6dee02fe32a1d7f9001f1e431f8ad43ba8",
+    "layout.py": "6caebf22356144bd997aea08e38f819daf929c5cc837d9f47548a32aa528ad5c",
+    "paddle_worker.py": "f0faac7e8723713a5a374b37e1baf29eb585e964e19b9d5b9d330bfed7fe4098",
+    "contracts.py": "51789cbbaf09b7a233dd7744f90497d0046d65435ccc6e2e49eb20cda9fe21f2",
+    "compress.py": "0880283986aae7a596353e7edfadd0547be21fc59f9a498ab90c1f98edf6c1cb",
+    "direction.py": "c28f140c6b1df06934d7e66da8261c24a7886a8146b8e1628b562b4bdb41031e",
+    "__init__.py": "2d042f9f573b5e5c4c26c5ba2bf09d3b0ef2cbc3d0202d206b84fe38ddcc3077"
+  },
+  "results": [
+    {
+      "name": "63_2%20copy.png",
+      "reference": 87,
+      "errors": 0,
+      "accuracy": 1.0,
+      "regions": 2,
+      "exact": 2,
+      "missing": 0,
+      "seconds": 9.758,
+      "blocks": 5,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.6112,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [
+        "方向判断置信度较低，已采用模型首选方向。请核对并按需手动旋转。"
+      ],
+      "details": [
+        {
+          "region": [
+            440,
+            115,
+            915,
+            236
+          ],
+          "lines": 2,
+          "reference": 40,
+          "hypothesis": 40,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              566.51,
+              183.27,
+              1118.7,
+              277.86
+            ],
+            [
+              712.42,
+              246.44,
+              957.06,
+              304.17
+            ]
+          ]
+        },
+        {
+          "region": [
+            871,
+            237,
+            1180,
+            293
+          ],
+          "lines": 2,
+          "reference": 47,
+          "hypothesis": 47,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              1226.29,
+              288.7,
+              1441.41,
+              324.92
+            ],
+            [
+              1100.39,
+              311.87,
+              1438.71,
+              368.07
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "208_in.png",
+      "reference": 150,
+      "errors": 0,
+      "accuracy": 1.0,
+      "regions": 2,
+      "exact": 2,
+      "missing": 0,
+      "seconds": 12.606,
+      "blocks": 17,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.6209,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [
+        "方向判断置信度较低，已采用模型首选方向。请核对并按需手动旋转。"
+      ],
+      "details": [
+        {
+          "region": [
+            370,
+            315,
+            1050,
+            467
+          ],
+          "lines": 4,
+          "reference": 126,
+          "hypothesis": 126,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              1776.94,
+              843.77,
+              1948.92,
+              890.03
+            ],
+            [
+              1233.41,
+              904.86,
+              2482.24,
+              1037.04
+            ],
+            [
+              1261.97,
+              980.08,
+              2443.74,
+              1105.78
+            ],
+            [
+              1092.7,
+              1039.71,
+              2596.74,
+              1188.77
+            ]
+          ]
+        },
+        {
+          "region": [
+            445,
+            470,
+            1000,
+            850
+          ],
+          "lines": 4,
+          "reference": 24,
+          "hypothesis": 24,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              1665.8,
+              1273.9,
+              1969.53,
+              1421.53
+            ],
+            [
+              1215.92,
+              1343.08,
+              2484.96,
+              1787.77
+            ],
+            [
+              1434.37,
+              1650.68,
+              2111.83,
+              2036.3
+            ],
+            [
+              1314.57,
+              1975.39,
+              2268.0,
+              2184.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "for_end2end.png",
+      "reference": 133,
+      "errors": 0,
+      "accuracy": 1.0,
+      "regions": 3,
+      "exact": 3,
+      "missing": 0,
+      "seconds": 11.786,
+      "blocks": 20,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.4741,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [
+        "图文区域内检测到连续正文，已优先保留可编辑文字，请核对插图边界。",
+        "方向判断置信度较低，已采用模型首选方向。请核对并按需手动旋转。"
+      ],
+      "details": [
+        {
+          "region": [
+            270,
+            270,
+            730,
+            430
+          ],
+          "lines": 2,
+          "reference": 23,
+          "hypothesis": 23,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              740.87,
+              709.93,
+              1039.59,
+              784.26
+            ],
+            [
+              701.14,
+              862.35,
+              1027.7,
+              916.31
+            ]
+          ]
+        },
+        {
+          "region": [
+            300,
+            435,
+            669,
+            524
+          ],
+          "lines": 1,
+          "reference": 10,
+          "hypothesis": 10,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              733.82,
+              984.14,
+              1449.33,
+              1211.46
+            ]
+          ]
+        },
+        {
+          "region": [
+            300,
+            525,
+            669,
+            569
+          ],
+          "lines": 2,
+          "reference": 100,
+          "hypothesis": 100,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              738.62,
+              1164.09,
+              1407.24,
+              1269.3
+            ],
+            [
+              738.45,
+              1196.35,
+              1444.71,
+              1302.21
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "42_2%20copy.png",
+      "reference": 102,
+      "errors": 0,
+      "accuracy": 1.0,
+      "regions": 3,
+      "exact": 3,
+      "missing": 0,
+      "seconds": 6.956,
+      "blocks": 20,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.9318,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [],
+      "details": [
+        {
+          "region": [
+            340,
+            240,
+            1190,
+            351
+          ],
+          "lines": 1,
+          "reference": 16,
+          "hypothesis": 16,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              358.4,
+              249.32,
+              1204.19,
+              427.01
+            ]
+          ]
+        },
+        {
+          "region": [
+            390,
+            351,
+            677,
+            399
+          ],
+          "lines": 1,
+          "reference": 13,
+          "hypothesis": 13,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              429.34,
+              349.63,
+              634.3,
+              402.98
+            ]
+          ]
+        },
+        {
+          "region": [
+            395,
+            400,
+            1190,
+            464
+          ],
+          "lines": 1,
+          "reference": 73,
+          "hypothesis": 73,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              421.96,
+              384.51,
+              1177.91,
+              526.84
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "27_2%20copy.png",
+      "reference": 97,
+      "errors": 1,
+      "accuracy": 0.989691,
+      "regions": 4,
+      "exact": 3,
+      "missing": 0,
+      "seconds": 11.04,
+      "blocks": 57,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.5464,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [
+        "方向判断置信度较低，已采用模型首选方向。请核对并按需手动旋转。"
+      ],
+      "details": [
+        {
+          "region": [
+            148,
+            140,
+            1220,
+            325
+          ],
+          "lines": 3,
+          "reference": 17,
+          "hypothesis": 18,
+          "errors": 1,
+          "edit_counts": {
+            "insert": 1,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              147.34,
+              119.57,
+              277.13,
+              221.36
+            ],
+            [
+              152.28,
+              177.36,
+              635.78,
+              302.44
+            ],
+            [
+              592.48,
+              182.91,
+              1033.26,
+              274.57
+            ]
+          ]
+        },
+        {
+          "region": [
+            919,
+            325,
+            1211,
+            418
+          ],
+          "lines": 1,
+          "reference": 5,
+          "hypothesis": 5,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              845.61,
+              273.31,
+              1044.58,
+              353.33
+            ]
+          ]
+        },
+        {
+          "region": [
+            146,
+            326,
+            621,
+            431
+          ],
+          "lines": 1,
+          "reference": 19,
+          "hypothesis": 19,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              153.98,
+              282.69,
+              510.19,
+              380.14
+            ]
+          ]
+        },
+        {
+          "region": [
+            146,
+            433,
+            860,
+            530
+          ],
+          "lines": 1,
+          "reference": 56,
+          "hypothesis": 56,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              156.51,
+              374.4,
+              750.86,
+              473.01
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "for_appearance.png",
+      "reference": 115,
+      "errors": 1,
+      "accuracy": 0.991304,
+      "regions": 3,
+      "exact": 2,
+      "missing": 0,
+      "seconds": 49.273,
+      "blocks": 95,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.9651,
+          "enhanced": true,
+          "unwarped": false
+        }
+      ],
+      "warnings": [],
+      "details": [
+        {
+          "region": [
+            51,
+            205,
+            697,
+            318
+          ],
+          "lines": 3,
+          "reference": 57,
+          "hypothesis": 57,
+          "errors": 1,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 1
+          },
+          "boxes": [
+            [
+              129.0,
+              364.0,
+              247.0,
+              400.0
+            ],
+            [
+              124.0,
+              400.0,
+              1108.0,
+              479.0
+            ],
+            [
+              126.0,
+              470.0,
+              1108.0,
+              546.0
+            ]
+          ]
+        },
+        {
+          "region": [
+            51,
+            318,
+            496,
+            381
+          ],
+          "lines": 1,
+          "reference": 21,
+          "hypothesis": 21,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              131.0,
+              560.0,
+              670.0,
+              604.0
+            ]
+          ]
+        },
+        {
+          "region": [
+            155,
+            404,
+            733,
+            450
+          ],
+          "lines": 1,
+          "reference": 37,
+          "hypothesis": 37,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              307.0,
+              740.0,
+              1236.0,
+              782.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "189_origin.png",
+      "reference": 152,
+      "errors": 0,
+      "accuracy": 1.0,
+      "regions": 2,
+      "exact": 2,
+      "missing": 0,
+      "seconds": 16.305,
+      "blocks": 100,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.411,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [
+        "方向判断置信度较低，已采用模型首选方向。请核对并按需手动旋转。"
+      ],
+      "details": [
+        {
+          "region": [
+            271,
+            457,
+            393,
+            495
+          ],
+          "lines": 1,
+          "reference": 13,
+          "hypothesis": 13,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              663.68,
+              1040.4,
+              854.28,
+              1120.38
+            ]
+          ]
+        },
+        {
+          "region": [
+            579,
+            324,
+            997,
+            403
+          ],
+          "lines": 3,
+          "reference": 139,
+          "hypothesis": 139,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              1316.47,
+              754.2,
+              2004.49,
+              852.1
+            ],
+            [
+              1358.58,
+              796.25,
+              2194.47,
+              901.27
+            ],
+            [
+              1318.51,
+              838.75,
+              2202.11,
+              945.73
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "151_in.png",
+      "reference": 128,
+      "errors": 3,
+      "accuracy": 0.976562,
+      "regions": 3,
+      "exact": 1,
+      "missing": 0,
+      "seconds": 15.905,
+      "blocks": 94,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.5837,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [
+        "方向判断置信度较低，已采用模型首选方向。请核对并按需手动旋转。"
+      ],
+      "details": [
+        {
+          "region": [
+            281,
+            276,
+            604,
+            354
+          ],
+          "lines": 1,
+          "reference": 28,
+          "hypothesis": 28,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              710.62,
+              693.5,
+              1185.68,
+              758.11
+            ]
+          ]
+        },
+        {
+          "region": [
+            841,
+            224,
+            1162,
+            353
+          ],
+          "lines": 1,
+          "reference": 28,
+          "hypothesis": 27,
+          "errors": 1,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 1,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              1993.9,
+              611.42,
+              2479.06,
+              709.42
+            ]
+          ]
+        },
+        {
+          "region": [
+            812,
+            368,
+            1118,
+            424
+          ],
+          "lines": 2,
+          "reference": 72,
+          "hypothesis": 72,
+          "errors": 2,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 2
+          },
+          "boxes": [
+            [
+              1877.16,
+              845.07,
+              2500.38,
+              948.72
+            ],
+            [
+              1878.88,
+              885.67,
+              2496.71,
+              987.76
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

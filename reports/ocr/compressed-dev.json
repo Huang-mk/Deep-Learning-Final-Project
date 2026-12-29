@@ -1,0 +1,88 @@
+{
+  "revision": "48006ab1d7664796f86657afc402fdd757070b7c572abacf66aa5d1bc67db995",
+  "engine": "default",
+  "ablation": null,
+  "records": [
+    {
+      "path": "compressed-dev-01.pdf",
+      "kind": "compressed",
+      "split": "dev",
+      "pages": [
+        {
+          "ref": 358,
+          "hyp": 357,
+          "errors": 1,
+          "changes": [
+            {
+              "op": "delete",
+              "ref": "1",
+              "hyp": ""
+            }
+          ],
+          "seconds": 14.8,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9857,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 358,
+          "hyp": 358,
+          "errors": 0,
+          "changes": [],
+          "seconds": 17.39,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9855,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 358,
+          "hyp": 358,
+          "errors": 0,
+          "changes": [],
+          "seconds": 17.78,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9855,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 1074,
+        "hyp": 1073,
+        "errors": 1,
+        "changes": [
+          {
+            "op": "delete",
+            "ref": "1",
+            "hyp": "资"
+          }
+        ]
+      },
+      "sections": 3,
+      "seconds": 51.75,
+      "peak_rss_mib": 1829.6
+    }
+  ]
+}

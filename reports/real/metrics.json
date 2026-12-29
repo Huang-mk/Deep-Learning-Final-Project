@@ -1,0 +1,876 @@
+{
+  "vision_sha256": "97d54ea626742e44a5d0748ac2e6c4473a9a13090d94546d3c4be91649a0ceda",
+  "worker_sha256": "3857e00ed9d330c34b7d6361fbda05fa4902f9f69539e200ab58bc18a1976f46",
+  "labels_sha256": "dee1055a8bd507b471cd58de74efac06c03ee255f19e8611cdd18d4e8d8ead09",
+  "orientation_sha256": "a08431af9e34804f1c10547c3fe44ea2278965a46c4dd7e886caa29974c50bdb",
+  "input_scale_width": 1350,
+  "totals": {
+    "reference": 964,
+    "errors": 5,
+    "accuracy": 0.994813,
+    "regions": 22,
+    "exact": 18,
+    "missing": 0,
+    "photos": 8,
+    "seconds": 89.355,
+    "median_seconds": 8.025
+  },
+  "results": [
+    {
+      "name": "63_2%20copy.png",
+      "label": "折页乐谱",
+      "url": "https://raw.githubusercontent.com/fh2019ustc/DocGeoNet/main/distorted/63_2%20copy.png",
+      "sha256": "1cb06cb73cb9eb42215d708a41095580c5b367c7d25c7585d474dac719b96d83",
+      "seconds": 7.999,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.6112,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [
+        "方向判断置信度较低，已采用模型首选方向。请核对并按需手动旋转。"
+      ],
+      "reference": 87,
+      "errors": 0,
+      "accuracy": 1.0,
+      "regions": 2,
+      "exact": 2,
+      "missing": 0,
+      "details": [
+        {
+          "region": [
+            440,
+            115,
+            915,
+            236
+          ],
+          "lines": 2,
+          "reference": 40,
+          "hypothesis": 40,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              566.51,
+              183.27,
+              1118.7,
+              277.86
+            ],
+            [
+              712.42,
+              246.44,
+              957.06,
+              304.17
+            ]
+          ]
+        },
+        {
+          "region": [
+            871,
+            237,
+            1180,
+            293
+          ],
+          "lines": 2,
+          "reference": 47,
+          "hypothesis": 47,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              1226.29,
+              288.7,
+              1441.41,
+              324.92
+            ],
+            [
+              1100.39,
+              311.87,
+              1438.71,
+              368.07
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "208_in.png",
+      "label": "大面积阴影",
+      "url": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/208_in.png",
+      "sha256": "96dabcc331e3aadf4adf2afbc60f01b1e9ed48c7ba3550b936be1bd863db62c0",
+      "seconds": 8.051,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.6209,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [
+        "方向判断置信度较低，已采用模型首选方向。请核对并按需手动旋转。"
+      ],
+      "reference": 150,
+      "errors": 0,
+      "accuracy": 1.0,
+      "regions": 2,
+      "exact": 2,
+      "missing": 0,
+      "details": [
+        {
+          "region": [
+            370,
+            315,
+            1050,
+            467
+          ],
+          "lines": 4,
+          "reference": 126,
+          "hypothesis": 126,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              1776.94,
+              843.77,
+              1948.92,
+              890.03
+            ],
+            [
+              1233.41,
+              904.86,
+              2482.24,
+              1037.04
+            ],
+            [
+              1261.97,
+              980.08,
+              2443.74,
+              1105.78
+            ],
+            [
+              1092.7,
+              1039.71,
+              2596.74,
+              1188.77
+            ]
+          ]
+        },
+        {
+          "region": [
+            445,
+            470,
+            1000,
+            850
+          ],
+          "lines": 4,
+          "reference": 24,
+          "hypothesis": 24,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              1665.8,
+              1273.9,
+              1969.53,
+              1421.53
+            ],
+            [
+              1215.92,
+              1343.08,
+              2484.96,
+              1787.77
+            ],
+            [
+              1434.37,
+              1650.68,
+              2111.83,
+              2036.3
+            ],
+            [
+              1314.57,
+              1975.39,
+              2268.0,
+              2184.7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "for_end2end.png",
+      "label": "弯曲图文页",
+      "url": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/for_end2end.png",
+      "sha256": "4e1fd4bdb01ec30c23b0164fd257bb5092dc897f9990e144a24ecabcc86d518f",
+      "seconds": 6.93,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.4741,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [
+        "方向判断置信度较低，已采用模型首选方向。请核对并按需手动旋转。"
+      ],
+      "reference": 133,
+      "errors": 0,
+      "accuracy": 1.0,
+      "regions": 3,
+      "exact": 3,
+      "missing": 0,
+      "details": [
+        {
+          "region": [
+            270,
+            270,
+            730,
+            430
+          ],
+          "lines": 2,
+          "reference": 23,
+          "hypothesis": 23,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              740.87,
+              709.93,
+              1039.59,
+              784.26
+            ],
+            [
+              701.14,
+              862.35,
+              1027.7,
+              916.31
+            ]
+          ]
+        },
+        {
+          "region": [
+            300,
+            435,
+            669,
+            524
+          ],
+          "lines": 1,
+          "reference": 10,
+          "hypothesis": 10,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              733.82,
+              984.14,
+              1449.33,
+              1211.46
+            ]
+          ]
+        },
+        {
+          "region": [
+            300,
+            525,
+            669,
+            569
+          ],
+          "lines": 2,
+          "reference": 100,
+          "hypothesis": 100,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              738.62,
+              1164.09,
+              1407.24,
+              1269.3
+            ],
+            [
+              738.45,
+              1196.35,
+              1444.71,
+              1302.21
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "42_2%20copy.png",
+      "label": "斜拍装饰标题",
+      "url": "https://raw.githubusercontent.com/fh2019ustc/DocScanner/main/distorted/42_2%20copy.png",
+      "sha256": "4af2fe45570283d31e3d9b8e6b2589a18ba228b9bad882328f8790a410b1911d",
+      "seconds": 5.59,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.9318,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [],
+      "reference": 102,
+      "errors": 0,
+      "accuracy": 1.0,
+      "regions": 3,
+      "exact": 3,
+      "missing": 0,
+      "details": [
+        {
+          "region": [
+            340,
+            240,
+            1190,
+            351
+          ],
+          "lines": 1,
+          "reference": 16,
+          "hypothesis": 16,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              358.4,
+              249.32,
+              1204.19,
+              427.01
+            ]
+          ]
+        },
+        {
+          "region": [
+            390,
+            351,
+            677,
+            399
+          ],
+          "lines": 1,
+          "reference": 13,
+          "hypothesis": 13,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              429.34,
+              349.63,
+              634.3,
+              402.98
+            ]
+          ]
+        },
+        {
+          "region": [
+            395,
+            400,
+            1190,
+            464
+          ],
+          "lines": 1,
+          "reference": 73,
+          "hypothesis": 73,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              421.96,
+              384.51,
+              1177.91,
+              526.84
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "27_2%20copy.png",
+      "label": "浅色折痕",
+      "url": "https://raw.githubusercontent.com/fh2019ustc/DocScanner/main/distorted/27_2%20copy.png",
+      "sha256": "565e9885993b104b04558bdb68f396697cd2351a988cd41b944c8cc64a325eb6",
+      "seconds": 6.019,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.5464,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [
+        "方向判断置信度较低，已采用模型首选方向。请核对并按需手动旋转。"
+      ],
+      "reference": 97,
+      "errors": 1,
+      "accuracy": 0.989691,
+      "regions": 4,
+      "exact": 3,
+      "missing": 0,
+      "details": [
+        {
+          "region": [
+            148,
+            140,
+            1220,
+            325
+          ],
+          "lines": 3,
+          "reference": 17,
+          "hypothesis": 18,
+          "errors": 1,
+          "edit_counts": {
+            "insert": 1,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              147.34,
+              119.57,
+              277.13,
+              221.36
+            ],
+            [
+              152.28,
+              177.36,
+              635.78,
+              302.44
+            ],
+            [
+              592.48,
+              182.91,
+              1033.26,
+              274.57
+            ]
+          ]
+        },
+        {
+          "region": [
+            919,
+            325,
+            1211,
+            418
+          ],
+          "lines": 1,
+          "reference": 5,
+          "hypothesis": 5,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              845.61,
+              273.31,
+              1044.58,
+              353.33
+            ]
+          ]
+        },
+        {
+          "region": [
+            146,
+            326,
+            621,
+            431
+          ],
+          "lines": 1,
+          "reference": 19,
+          "hypothesis": 19,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              153.98,
+              282.69,
+              510.19,
+              380.14
+            ]
+          ]
+        },
+        {
+          "region": [
+            146,
+            433,
+            860,
+            530
+          ],
+          "lines": 1,
+          "reference": 56,
+          "hypothesis": 56,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              156.51,
+              374.4,
+              750.86,
+              473.01
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "for_appearance.png",
+      "label": "竖折杂志",
+      "url": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/for_appearance.png",
+      "sha256": "609b6300dea85dad6f02da938657bc64c3d3f69e5b628648e039b4d567e1941f",
+      "seconds": 32.477,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.9651,
+          "enhanced": true,
+          "unwarped": false
+        }
+      ],
+      "warnings": [],
+      "reference": 115,
+      "errors": 1,
+      "accuracy": 0.991304,
+      "regions": 3,
+      "exact": 2,
+      "missing": 0,
+      "details": [
+        {
+          "region": [
+            51,
+            205,
+            697,
+            318
+          ],
+          "lines": 3,
+          "reference": 57,
+          "hypothesis": 57,
+          "errors": 1,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 1
+          },
+          "boxes": [
+            [
+              129.0,
+              364.0,
+              247.0,
+              400.0
+            ],
+            [
+              124.0,
+              400.0,
+              1108.0,
+              479.0
+            ],
+            [
+              126.0,
+              470.0,
+              1108.0,
+              546.0
+            ]
+          ]
+        },
+        {
+          "region": [
+            51,
+            318,
+            496,
+            381
+          ],
+          "lines": 1,
+          "reference": 21,
+          "hypothesis": 21,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              131.0,
+              560.0,
+              670.0,
+              604.0
+            ]
+          ]
+        },
+        {
+          "region": [
+            155,
+            404,
+            733,
+            450
+          ],
+          "lines": 1,
+          "reference": 37,
+          "hypothesis": 37,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              307.0,
+              740.0,
+              1236.0,
+              782.0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "189_origin.png",
+      "label": "双栏论文小字",
+      "url": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/189_origin.png",
+      "sha256": "da81a0295d6eed1360bb084e8a7ef048d4809f9a7372d259d84b16e8b672d038",
+      "seconds": 10.86,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.411,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [
+        "方向判断置信度较低，已采用模型首选方向。请核对并按需手动旋转。"
+      ],
+      "reference": 152,
+      "errors": 0,
+      "accuracy": 1.0,
+      "regions": 2,
+      "exact": 2,
+      "missing": 0,
+      "details": [
+        {
+          "region": [
+            271,
+            457,
+            393,
+            495
+          ],
+          "lines": 1,
+          "reference": 13,
+          "hypothesis": 13,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              663.68,
+              1040.4,
+              854.28,
+              1120.38
+            ]
+          ]
+        },
+        {
+          "region": [
+            579,
+            324,
+            997,
+            403
+          ],
+          "lines": 3,
+          "reference": 139,
+          "hypothesis": 139,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              1316.47,
+              754.2,
+              2004.49,
+              852.1
+            ],
+            [
+              1358.58,
+              796.25,
+              2194.47,
+              901.27
+            ],
+            [
+              1318.51,
+              838.75,
+              2202.11,
+              945.73
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "151_in.png",
+      "label": "户外折页报告",
+      "url": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/151_in.png",
+      "sha256": "4ddf387d2e12257db7a5a18439b4d9a96f39dd2985dc0169523ac08f2a785cac",
+      "seconds": 11.429,
+      "processing": [
+        {
+          "rotation": 0,
+          "confidence": 0.5837,
+          "enhanced": true,
+          "unwarped": true
+        }
+      ],
+      "warnings": [
+        "方向判断置信度较低，已采用模型首选方向。请核对并按需手动旋转。"
+      ],
+      "reference": 128,
+      "errors": 3,
+      "accuracy": 0.976562,
+      "regions": 3,
+      "exact": 1,
+      "missing": 0,
+      "details": [
+        {
+          "region": [
+            281,
+            276,
+            604,
+            354
+          ],
+          "lines": 1,
+          "reference": 28,
+          "hypothesis": 28,
+          "errors": 0,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              710.62,
+              693.5,
+              1185.68,
+              758.11
+            ]
+          ]
+        },
+        {
+          "region": [
+            841,
+            224,
+            1162,
+            353
+          ],
+          "lines": 1,
+          "reference": 28,
+          "hypothesis": 27,
+          "errors": 1,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 1,
+            "replace": 0
+          },
+          "boxes": [
+            [
+              1993.9,
+              611.42,
+              2479.06,
+              709.42
+            ]
+          ]
+        },
+        {
+          "region": [
+            812,
+            368,
+            1118,
+            424
+          ],
+          "lines": 2,
+          "reference": 72,
+          "hypothesis": 72,
+          "errors": 2,
+          "edit_counts": {
+            "insert": 0,
+            "delete": 0,
+            "replace": 2
+          },
+          "boxes": [
+            [
+              1877.16,
+              845.07,
+              2500.38,
+              948.72
+            ],
+            [
+              1878.88,
+              885.67,
+              2496.71,
+              987.76
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

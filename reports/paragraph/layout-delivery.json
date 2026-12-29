@@ -1,0 +1,905 @@
+{
+  "split": "test",
+  "revision": "39f2b0c4829dd1de996a1f8bd83e85769a8b699c589fc9c44250d3bce8a8fd95",
+  "totals": {
+    "native": {
+      "errors": 0,
+      "chars": 8980,
+      "cells": 0,
+      "correct": 0,
+      "nonempty": 0,
+      "nonempty_correct": 0,
+      "extra_cells": 0,
+      "direct_errors": 0,
+      "docs": 5,
+      "pages": 20,
+      "preview_pages": 20,
+      "preview_alerts": 0,
+      "two_column_sections": 0,
+      "figures": 0,
+      "seconds_total": 34.63,
+      "peak_mib": 1221.4,
+      "slowest": "native-test-06.pdf",
+      "worst": null,
+      "failed": 0
+    },
+    "column": {
+      "errors": 0,
+      "chars": 6480,
+      "cells": 0,
+      "correct": 0,
+      "nonempty": 0,
+      "nonempty_correct": 0,
+      "extra_cells": 0,
+      "direct_errors": 4324,
+      "docs": 3,
+      "pages": 12,
+      "preview_pages": 12,
+      "preview_alerts": 0,
+      "two_column_sections": 12,
+      "figures": 0,
+      "seconds_total": 5.41,
+      "peak_mib": 1228.3,
+      "slowest": "column-test-05.pdf",
+      "worst": null,
+      "failed": 0
+    },
+    "table": {
+      "errors": 0,
+      "chars": 2324,
+      "cells": 592,
+      "correct": 592,
+      "nonempty": 580,
+      "nonempty_correct": 580,
+      "extra_cells": 0,
+      "direct_errors": 0,
+      "docs": 4,
+      "pages": 16,
+      "preview_pages": 16,
+      "preview_alerts": 0,
+      "two_column_sections": 0,
+      "figures": 0,
+      "seconds_total": 6.74,
+      "peak_mib": 1234.0,
+      "slowest": "table-test-05.pdf",
+      "worst": null,
+      "failed": 0
+    }
+  },
+  "documents": [
+    {
+      "path": "native-test-06.pdf",
+      "kind": "native",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 360,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 2,
+          "chars": 360,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 3,
+          "chars": 360,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 4,
+          "chars": 360,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        }
+      ],
+      "generated_pages": 4,
+      "preview_pages": 4,
+      "double_columns": 0,
+      "images": 0,
+      "preview_warnings": [],
+      "page_warnings": [
+        [],
+        [
+          "此区域未找到可编辑文字，已保留原图。"
+        ],
+        [],
+        [
+          "此区域未找到可编辑文字，已保留原图。"
+        ]
+      ],
+      "seconds_docx": 6.999,
+      "seconds_total": 10.342,
+      "peak_mib": 1123.8
+    },
+    {
+      "path": "native-test-07.pdf",
+      "kind": "native",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 375,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 2,
+          "chars": 375,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 3,
+          "chars": 375,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 4,
+          "chars": 375,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        }
+      ],
+      "generated_pages": 4,
+      "preview_pages": 4,
+      "double_columns": 0,
+      "images": 0,
+      "preview_warnings": [],
+      "page_warnings": [
+        [],
+        [
+          "此区域未找到可编辑文字，已保留原图。"
+        ],
+        [],
+        [
+          "此区域未找到可编辑文字，已保留原图。"
+        ]
+      ],
+      "seconds_docx": 1.927,
+      "seconds_total": 5.391,
+      "peak_mib": 1163.5
+    },
+    {
+      "path": "native-test-08.pdf",
+      "kind": "native",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 777,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 2,
+          "chars": 777,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 3,
+          "chars": 777,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 4,
+          "chars": 777,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        }
+      ],
+      "generated_pages": 4,
+      "preview_pages": 4,
+      "double_columns": 0,
+      "images": 0,
+      "preview_warnings": [],
+      "page_warnings": [
+        [],
+        [
+          "此区域未找到可编辑文字，已保留原图。"
+        ],
+        [],
+        []
+      ],
+      "seconds_docx": 3.121,
+      "seconds_total": 8.149,
+      "peak_mib": 1221.4
+    },
+    {
+      "path": "native-test-09.pdf",
+      "kind": "native",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 358,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 2,
+          "chars": 358,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 3,
+          "chars": 358,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 4,
+          "chars": 358,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        }
+      ],
+      "generated_pages": 4,
+      "preview_pages": 4,
+      "double_columns": 0,
+      "images": 0,
+      "preview_warnings": [],
+      "page_warnings": [
+        [],
+        [
+          "此区域未找到可编辑文字，已保留原图。"
+        ],
+        [],
+        [
+          "此区域未找到可编辑文字，已保留原图。"
+        ]
+      ],
+      "seconds_docx": 2.292,
+      "seconds_total": 5.731,
+      "peak_mib": 1201.1
+    },
+    {
+      "path": "native-test-10.pdf",
+      "kind": "native",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 375,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 2,
+          "chars": 375,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 3,
+          "chars": 375,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        },
+        {
+          "page": 4,
+          "chars": 375,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 0
+        }
+      ],
+      "generated_pages": 4,
+      "preview_pages": 4,
+      "double_columns": 0,
+      "images": 0,
+      "preview_warnings": [],
+      "page_warnings": [
+        [],
+        [
+          "此区域未找到可编辑文字，已保留原图。"
+        ],
+        [],
+        [
+          "此区域未找到可编辑文字，已保留原图。"
+        ]
+      ],
+      "seconds_docx": 1.882,
+      "seconds_total": 5.019,
+      "peak_mib": 1220.1
+    },
+    {
+      "path": "table-test-05.pdf",
+      "kind": "table",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 137,
+          "errors": 0,
+          "cells": 36,
+          "correct": 36,
+          "nonempty": 36,
+          "nonempty_correct": 36,
+          "extra_cells": 0,
+          "table_style": "ruled",
+          "direct_errors": 0
+        },
+        {
+          "page": 2,
+          "chars": 138,
+          "errors": 0,
+          "cells": 36,
+          "correct": 36,
+          "nonempty": 36,
+          "nonempty_correct": 36,
+          "extra_cells": 0,
+          "table_style": "ruled",
+          "direct_errors": 0
+        },
+        {
+          "page": 3,
+          "chars": 139,
+          "errors": 0,
+          "cells": 36,
+          "correct": 36,
+          "nonempty": 36,
+          "nonempty_correct": 36,
+          "extra_cells": 0,
+          "table_style": "borderless",
+          "direct_errors": 0
+        },
+        {
+          "page": 4,
+          "chars": 144,
+          "errors": 0,
+          "cells": 40,
+          "correct": 40,
+          "nonempty": 37,
+          "nonempty_correct": 37,
+          "extra_cells": 0,
+          "table_style": "merged",
+          "direct_errors": 0
+        }
+      ],
+      "generated_pages": 4,
+      "preview_pages": 4,
+      "double_columns": 0,
+      "images": 0,
+      "preview_warnings": [],
+      "page_warnings": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "seconds_docx": 0.23,
+      "seconds_total": 1.709,
+      "peak_mib": 1234.0
+    },
+    {
+      "path": "table-test-06.pdf",
+      "kind": "table",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 139,
+          "errors": 0,
+          "cells": 36,
+          "correct": 36,
+          "nonempty": 36,
+          "nonempty_correct": 36,
+          "extra_cells": 0,
+          "table_style": "ruled",
+          "direct_errors": 0
+        },
+        {
+          "page": 2,
+          "chars": 140,
+          "errors": 0,
+          "cells": 36,
+          "correct": 36,
+          "nonempty": 36,
+          "nonempty_correct": 36,
+          "extra_cells": 0,
+          "table_style": "ruled",
+          "direct_errors": 0
+        },
+        {
+          "page": 3,
+          "chars": 141,
+          "errors": 0,
+          "cells": 36,
+          "correct": 36,
+          "nonempty": 36,
+          "nonempty_correct": 36,
+          "extra_cells": 0,
+          "table_style": "borderless",
+          "direct_errors": 0
+        },
+        {
+          "page": 4,
+          "chars": 147,
+          "errors": 0,
+          "cells": 40,
+          "correct": 40,
+          "nonempty": 37,
+          "nonempty_correct": 37,
+          "extra_cells": 0,
+          "table_style": "merged",
+          "direct_errors": 0
+        }
+      ],
+      "generated_pages": 4,
+      "preview_pages": 4,
+      "double_columns": 0,
+      "images": 0,
+      "preview_warnings": [],
+      "page_warnings": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "seconds_docx": 0.247,
+      "seconds_total": 1.706,
+      "peak_mib": 1217.7
+    },
+    {
+      "path": "table-test-07.pdf",
+      "kind": "table",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 136,
+          "errors": 0,
+          "cells": 36,
+          "correct": 36,
+          "nonempty": 36,
+          "nonempty_correct": 36,
+          "extra_cells": 0,
+          "table_style": "ruled",
+          "direct_errors": 0
+        },
+        {
+          "page": 2,
+          "chars": 135,
+          "errors": 0,
+          "cells": 36,
+          "correct": 36,
+          "nonempty": 36,
+          "nonempty_correct": 36,
+          "extra_cells": 0,
+          "table_style": "ruled",
+          "direct_errors": 0
+        },
+        {
+          "page": 3,
+          "chars": 139,
+          "errors": 0,
+          "cells": 36,
+          "correct": 36,
+          "nonempty": 36,
+          "nonempty_correct": 36,
+          "extra_cells": 0,
+          "table_style": "borderless",
+          "direct_errors": 0
+        },
+        {
+          "page": 4,
+          "chars": 143,
+          "errors": 0,
+          "cells": 40,
+          "correct": 40,
+          "nonempty": 37,
+          "nonempty_correct": 37,
+          "extra_cells": 0,
+          "table_style": "merged",
+          "direct_errors": 0
+        }
+      ],
+      "generated_pages": 4,
+      "preview_pages": 4,
+      "double_columns": 0,
+      "images": 0,
+      "preview_warnings": [],
+      "page_warnings": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "seconds_docx": 0.236,
+      "seconds_total": 1.694,
+      "peak_mib": 1214.6
+    },
+    {
+      "path": "table-test-08.pdf",
+      "kind": "table",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 157,
+          "errors": 0,
+          "cells": 36,
+          "correct": 36,
+          "nonempty": 36,
+          "nonempty_correct": 36,
+          "extra_cells": 0,
+          "table_style": "ruled",
+          "direct_errors": 0
+        },
+        {
+          "page": 2,
+          "chars": 159,
+          "errors": 0,
+          "cells": 36,
+          "correct": 36,
+          "nonempty": 36,
+          "nonempty_correct": 36,
+          "extra_cells": 0,
+          "table_style": "ruled",
+          "direct_errors": 0
+        },
+        {
+          "page": 3,
+          "chars": 160,
+          "errors": 0,
+          "cells": 36,
+          "correct": 36,
+          "nonempty": 36,
+          "nonempty_correct": 36,
+          "extra_cells": 0,
+          "table_style": "borderless",
+          "direct_errors": 0
+        },
+        {
+          "page": 4,
+          "chars": 170,
+          "errors": 0,
+          "cells": 40,
+          "correct": 40,
+          "nonempty": 37,
+          "nonempty_correct": 37,
+          "extra_cells": 0,
+          "table_style": "merged",
+          "direct_errors": 0
+        }
+      ],
+      "generated_pages": 4,
+      "preview_pages": 4,
+      "double_columns": 0,
+      "images": 0,
+      "preview_warnings": [],
+      "page_warnings": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "seconds_docx": 0.228,
+      "seconds_total": 1.632,
+      "peak_mib": 1233.9
+    },
+    {
+      "path": "column-test-04.pdf",
+      "kind": "column",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 528,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 357
+        },
+        {
+          "page": 2,
+          "chars": 528,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 353
+        },
+        {
+          "page": 3,
+          "chars": 528,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 353
+        },
+        {
+          "page": 4,
+          "chars": 528,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 356
+        }
+      ],
+      "generated_pages": 4,
+      "preview_pages": 4,
+      "double_columns": 4,
+      "images": 0,
+      "preview_warnings": [],
+      "page_warnings": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "seconds_docx": 0.291,
+      "seconds_total": 1.805,
+      "peak_mib": 1193.1
+    },
+    {
+      "path": "column-test-05.pdf",
+      "kind": "column",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 562,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 372
+        },
+        {
+          "page": 2,
+          "chars": 562,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 373
+        },
+        {
+          "page": 3,
+          "chars": 562,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 371
+        },
+        {
+          "page": 4,
+          "chars": 562,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 371
+        }
+      ],
+      "generated_pages": 4,
+      "preview_pages": 4,
+      "double_columns": 4,
+      "images": 0,
+      "preview_warnings": [],
+      "page_warnings": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "seconds_docx": 0.33,
+      "seconds_total": 1.855,
+      "peak_mib": 1228.3
+    },
+    {
+      "path": "column-test-06.pdf",
+      "kind": "column",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 530,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 355
+        },
+        {
+          "page": 2,
+          "chars": 530,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 354
+        },
+        {
+          "page": 3,
+          "chars": 530,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 355
+        },
+        {
+          "page": 4,
+          "chars": 530,
+          "errors": 0,
+          "cells": 0,
+          "correct": 0,
+          "nonempty": 0,
+          "nonempty_correct": 0,
+          "extra_cells": 0,
+          "table_style": null,
+          "direct_errors": 354
+        }
+      ],
+      "generated_pages": 4,
+      "preview_pages": 4,
+      "double_columns": 4,
+      "images": 0,
+      "preview_warnings": [],
+      "page_warnings": [
+        [],
+        [],
+        [],
+        []
+      ],
+      "seconds_docx": 0.286,
+      "seconds_total": 1.752,
+      "peak_mib": 1218.9
+    }
+  ]
+}

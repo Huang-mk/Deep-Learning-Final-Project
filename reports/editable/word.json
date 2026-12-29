@@ -1,0 +1,65 @@
+[
+  {
+    "sample": "18c0",
+    "pages": 1,
+    "edited_pages": 1,
+    "edge": 0.996,
+    "changed_pixels": 1029,
+    "change_width": 117,
+    "change_height": 14
+  },
+  {
+    "sample": "22f2",
+    "pages": 1,
+    "edited_pages": 1,
+    "edge": 0.9793,
+    "changed_pixels": 2808,
+    "change_width": 206,
+    "change_height": 21
+  },
+  {
+    "sample": "5e23",
+    "pages": 1,
+    "edited_pages": 1,
+    "edge": 0.9214,
+    "changed_pixels": 1153,
+    "change_width": 429,
+    "change_height": 13
+  },
+  {
+    "sample": "b483",
+    "pages": 1,
+    "edited_pages": 1,
+    "edge": 0.9816,
+    "changed_pixels": 2582,
+    "change_width": 274,
+    "change_height": 17
+  },
+  {
+    "sample": "local",
+    "pages": 1,
+    "edited_pages": 1,
+    "edge": 0.998,
+    "changed_pixels": 474,
+    "change_width": 33,
+    "change_height": 17
+  },
+  {
+    "sample": "sample",
+    "pages": 1,
+    "edited_pages": 1,
+    "edge": 0.3437,
+    "changed_pixels": 1700,
+    "change_width": 159,
+    "change_height": 15
+  },
+  {
+    "sample": "zh",
+    "pages": 1,
+    "edited_pages": 1,
+    "edge": 0.9199,
+    "changed_pixels": 284,
+    "change_width": 31,
+    "change_height": 13
+  }
+]

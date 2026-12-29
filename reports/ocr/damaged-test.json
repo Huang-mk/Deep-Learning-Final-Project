@@ -1,0 +1,16 @@
+{
+  "revision": "5bb509e194c5c2e76ec9d581d4baae9d9427a7236518161e0453a780b71b62f9",
+  "engine": "default",
+  "ablation": null,
+  "records": [
+    {
+      "path": "damaged-test-02.pdf",
+      "kind": "damaged",
+      "split": "test",
+      "pages": [],
+      "rejected": "PDF 结构损坏或无法解析，请检查文件。",
+      "seconds": 0.0,
+      "peak_rss_mib": 0.0
+    }
+  ]
+}

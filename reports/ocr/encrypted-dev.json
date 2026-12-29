@@ -1,0 +1,16 @@
+{
+  "revision": "8bd4d857261c645ec78d0dcf1b11c13c7f3917cd7d937d3d57f85377f6899c1f",
+  "engine": "default",
+  "ablation": null,
+  "records": [
+    {
+      "path": "encrypted-dev-01.pdf",
+      "kind": "encrypted",
+      "split": "dev",
+      "pages": [],
+      "rejected": "文件已加密，请使用解锁后的 PDF。",
+      "seconds": 0.01,
+      "peak_rss_mib": 0.0
+    }
+  ]
+}

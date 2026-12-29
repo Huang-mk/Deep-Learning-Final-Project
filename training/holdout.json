@@ -1,0 +1,52 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/fh2019ustc/DocScanner/main/distorted/27_2%20copy.png",
+    "sha256": "565e9885993b104b04558bdb68f396697cd2351a988cd41b944c8cc64a325eb6",
+    "clockwise": 0
+  },
+  {
+    "url": "https://raw.githubusercontent.com/fh2019ustc/DocScanner/main/distorted/42_2%20copy.png",
+    "sha256": "4af2fe45570283d31e3d9b8e6b2589a18ba228b9bad882328f8790a410b1911d",
+    "clockwise": 0
+  },
+  {
+    "url": "https://raw.githubusercontent.com/fh2019ustc/DocGeoNet/main/distorted/63_2%20copy.png",
+    "sha256": "1cb06cb73cb9eb42215d708a41095580c5b367c7d25c7585d474dac719b96d83",
+    "clockwise": 0
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/151_in.png",
+    "sha256": "4ddf387d2e12257db7a5a18439b4d9a96f39dd2985dc0169523ac08f2a785cac",
+    "clockwise": 0
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/189_origin.png",
+    "sha256": "da81a0295d6eed1360bb084e8a7ef048d4809f9a7372d259d84b16e8b672d038",
+    "clockwise": 0
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/190_in.png",
+    "sha256": "734f8eb20e4cda96321c7504d31d3d23046d373663e1c28d845a00b02729ee85",
+    "clockwise": 0
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/208_in.png",
+    "sha256": "96dabcc331e3aadf4adf2afbc60f01b1e9ed48c7ba3550b936be1bd863db62c0",
+    "clockwise": 0
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/for_end2end.png",
+    "sha256": "4e1fd4bdb01ec30c23b0164fd257bb5092dc897f9990e144a24ecabcc86d518f",
+    "clockwise": 0
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/for_deshadowing.jpg",
+    "sha256": "0fb3ed825ecd17cd08b91d78e15c8f13f2a87f3121688008c20d280684d041d4",
+    "clockwise": 0
+  },
+  {
+    "url": "https://raw.githubusercontent.com/ZZZHANG-jx/DocRes/master/input/for_appearance.png",
+    "sha256": "609b6300dea85dad6f02da938657bc64c3d3f69e5b628648e039b4d567e1941f",
+    "clockwise": 0
+  }
+]

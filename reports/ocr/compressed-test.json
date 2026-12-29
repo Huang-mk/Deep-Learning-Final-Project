@@ -1,0 +1,250 @@
+{
+  "revision": "5bb509e194c5c2e76ec9d581d4baae9d9427a7236518161e0453a780b71b62f9",
+  "engine": "default",
+  "ablation": null,
+  "records": [
+    {
+      "path": "compressed-test-04.pdf",
+      "kind": "compressed",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 358,
+          "hyp": 357,
+          "errors": 1,
+          "changes": [
+            {
+              "op": "delete",
+              "ref": "1",
+              "hyp": ""
+            }
+          ],
+          "seconds": 8.57,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9861,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 358,
+          "hyp": 358,
+          "errors": 0,
+          "changes": [],
+          "seconds": 7.64,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9859,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 358,
+          "hyp": 358,
+          "errors": 0,
+          "changes": [],
+          "seconds": 7.61,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9861,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 1074,
+        "hyp": 1073,
+        "errors": 1,
+        "changes": [
+          {
+            "op": "delete",
+            "ref": "1",
+            "hyp": "资"
+          }
+        ]
+      },
+      "sections": 3,
+      "seconds": 24.93,
+      "peak_rss_mib": 2351.7
+    },
+    {
+      "path": "compressed-test-05.pdf",
+      "kind": "compressed",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 375,
+          "hyp": 374,
+          "errors": 1,
+          "changes": [
+            {
+              "op": "delete",
+              "ref": "1",
+              "hyp": ""
+            }
+          ],
+          "seconds": 16.36,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9862,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 0,
+          "changes": [],
+          "seconds": 8.07,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9863,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 375,
+          "hyp": 375,
+          "errors": 0,
+          "changes": [],
+          "seconds": 8.14,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9863,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 1125,
+        "hyp": 1124,
+        "errors": 1,
+        "changes": [
+          {
+            "op": "delete",
+            "ref": "1",
+            "hyp": "资"
+          }
+        ]
+      },
+      "sections": 3,
+      "seconds": 33.74,
+      "peak_rss_mib": 2362.6
+    },
+    {
+      "path": "compressed-test-06.pdf",
+      "kind": "compressed",
+      "split": "test",
+      "pages": [
+        {
+          "ref": 360,
+          "hyp": 359,
+          "errors": 1,
+          "changes": [
+            {
+              "op": "delete",
+              "ref": "1",
+              "hyp": ""
+            }
+          ],
+          "seconds": 8.61,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9854,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 360,
+          "hyp": 360,
+          "errors": 0,
+          "changes": [],
+          "seconds": 7.67,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9855,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        },
+        {
+          "ref": 360,
+          "hyp": 360,
+          "errors": 0,
+          "changes": [],
+          "seconds": 7.52,
+          "warnings": [],
+          "stages": [
+            {
+              "rotation": 0,
+              "confidence": 0.9855,
+              "enhanced": false
+            }
+          ],
+          "correct_angle": 0,
+          "candidates": 0
+        }
+      ],
+      "preview": [],
+      "has_preview": true,
+      "docx": {
+        "ref": 1080,
+        "hyp": 1079,
+        "errors": 1,
+        "changes": [
+          {
+            "op": "delete",
+            "ref": "1",
+            "hyp": "资"
+          }
+        ]
+      },
+      "sections": 3,
+      "seconds": 24.9,
+      "peak_rss_mib": 2362.7
+    }
+  ]
+}

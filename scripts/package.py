@@ -13,7 +13,7 @@ TOP="ScanStar/"
 CORE=[
     "README-macOS.md","Start-ScanStar.command","Start-ScanStar-LAN.command",
     "requirements-mac.txt","requirements-paddle-mac.txt",
-    ".gitignore",".gitattributes","README.md","接手开发先读.md","Start-ScanStar.cmd",
+    ".gitignore",".gitattributes","README.md","HANDOFF.md","Start-ScanStar.cmd",
     "requirements.txt","requirements-paddle.txt","fixtures/README.md","fixtures/demo.pdf",
     "models/orientation.pt","models/orientation.onnx","models/paragraph.npz","models/paddle.sha256.json",
     "web/index.html","web/tsconfig.json","web/package.json","web/package-lock.json",

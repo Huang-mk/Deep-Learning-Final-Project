@@ -1,8 +1,8 @@
 # ScanStar 接手开发
 
-只需接收 `ScanStar-full.zip`。包内有前后端源码、依赖清单、网页构建、模型、训练脚本、65 份合成测试文件和报告。首次安装需联网。请在新目录解压，避免覆盖现有代码或运行中的任务。
+下载 GitHub 源码时请按 [README](README.md) 安装。以下说明适用于另行生成的 `ScanStar-full.zip`。包内有前后端源码、依赖清单、网页构建、模型、训练脚本、65 份合成测试文件和报告。首次安装需联网。请在新目录解压，避免覆盖现有代码或运行中的任务。
 
-当前版本改进了 PDF 转 Word 的公式、表格、形状、标题、字体与段落缩进。请先读[复杂版面处理与复测](docs/word-layout.md)。本轮测试通过 88 项。早期[版式评测](reports/paragraph/README.md)和[可编辑性记录](reports/editable/README.md)使用各自当时的代码。
+当前版本改进了 PDF 转 Word 的公式、表格、形状、标题、字体与段落缩进。请先读[复杂版面处理与复测](docs/word-layout.md)。早期[版式评测](reports/paragraph/README.md)和[可编辑性记录](reports/editable/README.md)使用各自当时的代码。
 
 后续可优先处理两类问题。扫描表格在原稿定位模式下有时只保留图文，无法增删行列。多行公式、积分和复杂图层可能退回局部图片。建议先用脱敏样本补充回归测试，再同时检查网页预览与 Microsoft Word 中的可编辑性。
 

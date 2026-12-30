@@ -3,10 +3,15 @@
 set -euo pipefail
 cd -- "$(dirname -- "$0")/.."
 export PATH="$HOME/.local/bin:$PWD/.devnode/bin:$PATH"
+if [[ "${1:-}" == "--reuse-web" ]]; then python3 scripts/prepare_web.py; fi
 mkdir -p .runtime .devnode
-command -v uv >/dev/null || { echo '需要先在 Ubuntu 中安装 uv。'; exit 1; }
+if ! command -v uv >/dev/null; then
+    python3 -m venv .runtime/installer || { echo '请先安装 python3-venv。'; exit 1; }
+    .runtime/installer/bin/python -m pip install uv
+    export PATH="$PWD/.runtime/installer/bin:$PATH"
+fi
 export UV_HTTP_TIMEOUT=120
-export UV_DEFAULT_INDEX="${UV_DEFAULT_INDEX:-https://pypi.tuna.tsinghua.edu.cn/simple}"
+export UV_DEFAULT_INDEX="${UV_DEFAULT_INDEX:-https://pypi.org/simple}"
 for spec in ".venv:requirements.txt" ".runtime/pp:requirements-paddle.txt"; do
     venv="${spec%%:*}"
     if ! test -x "$venv/bin/python"; then uv venv --python /usr/bin/python3 "$venv"; fi
@@ -18,7 +23,7 @@ python3 scripts/relocate_office.py
 test -s models/orientation.onnx || { echo '请先恢复自训模型或按 training/README.md 重新训练。'; exit 1; }
 if ! test -s fixtures/demo.pdf; then .venv/bin/python scripts/demo.py; fi
 test -s models/paragraph.npz || { echo '缺少段落模型，请从发行包恢复 models/paragraph.npz。'; exit 1; }
-.venv/bin/python -c 'from rapidocr import RapidOCR; RapidOCR()'
+.venv/bin/python -c 'from scanstar import app; from scanstar.vision import lite; lite()'
 touch .runtime/installed
 if [[ "${1:-}" == "--reuse-web" && -s web/dist/index.html ]]; then
     echo '已使用随包提供的前端构建。'

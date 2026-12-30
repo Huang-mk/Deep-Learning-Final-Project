@@ -2,7 +2,8 @@
 set -eu
 cd "$(dirname "$0")/.."
 export PATH="/Library/Frameworks/Python.framework/Versions/3.11/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
-python3.11 -c 'import platform; assert platform.machine()=="arm64"' || { echo "需要 Apple Silicon 原生 Python 3.11"; exit 1; }
+python3.11 -c 'import platform,sys; assert platform.machine()=="arm64" and sys.version_info >= (3,11,4)' || { echo "需要 Apple Silicon 原生 Python 3.11.4 或更新的 3.11 版本"; exit 1; }
+python3.11 scripts/prepare_web.py
 mkdir -p .runtime
 rm -f .runtime/mac-ready
 install_env() {
